@@ -5,7 +5,7 @@
 *Developers*: This actor develops the system.
 
 Use Cases:
-• Register: A user that is interested in having an account will be able to make one by providing a email and password. 
+#Register: A user that is interested in having an account will be able to make one by providing a email and password. 
 •	Sign In: Users with a pre-existing account can sign-in to their accounts.
 •	Search: Users with and without an account can search for recipes.
 •	Change Account Settings: User with account will be able to change any account settings here. This includes their email, name, username, password and personal information such as dietary restrictions, calorie count, macro count, weight goal, and current weight.
