@@ -1,10 +1,10 @@
-*Actors*: User, Admin, Developers
+*Actors*:
 *User with Account*: This actor has an account on the system which will give them access to all features developed in the application.
 *User without an Account*: This actor does not have an account on the system which will only give them access to search recipes.
 *Admin*: This actor manages the server.
 *Developers*: This actor develops the system.
 
-Use Cases:
+*Use Cases*:
 *Register: A user that is interested in having an account will be able to make one by providing a email and password. 
 •	Sign In: Users with a pre-existing account can sign-in to their accounts.
 •	Search: Users with and without an account can search for recipes.
