@@ -1,4 +1,4 @@
-*1.	Milestone 1: Feb 9th
+*Milestone 1: Feb 9th*
 *a.	System Feature: 
 *i.	Android: Nothing until backend is well defined
 *ii.	IOS: “
