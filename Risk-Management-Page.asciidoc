@@ -1,1 +1,13 @@
-Risk Management Page 
+. What engineering challenges need to be addressed or managed in building the system?
+a.	Micro-service is difficult
+b.	Recommender system will be hard 
+c.	Data cleansing will be a challenge
+d.	Keeping Android and iOS front end consistent
+e.	 
+. What organizational challenges, in terms of your group and working environment need to be addressed or managed in order to build the system? 
+a.	We need to have a well-defined backend before starting front end
+i.	If back end gets delayed then start of front end gets delayed also
+3.	What deployment challenges need to be addressed or managed in order to demonstrate progress and deploy the system to your customer?
+a.	We need to get a VM which costs money
+b.	Micro services will be hard to implement and deploy
+
