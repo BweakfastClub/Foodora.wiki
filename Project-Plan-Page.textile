@@ -1,6 +1,7 @@
 The purpose of this page is to identify the main deliverables at each milestone in terms of system features, development environment, and documentation.
 
 _*Milestone 1: Feb 9th*_
+
 *Student Responsible: MinhThao Dang*
 *System Feature:*
 * Android: We will not be starting any front end until the back-end is well defined. No front end goals set for this milestone.
@@ -13,7 +14,9 @@ _*Milestone 1: Feb 9th*_
 *Documentation:*
 * Issues
 
+
 _*Milestone 2: March 9th*_
+
 *Student Responsible: MinhThao Dang*
 *System Feature:*
 * Android: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
@@ -25,9 +28,28 @@ _*Milestone 2: March 9th*_
    4.	Have a complete Cassandra schema
    5.	Have testing framework up for API endpoints and unit tests
 
-
 *Development Environment:*
-* Have Cassandra set up
+* Set up Docker and NPM
 
 *Documentation:*
-* Issues
+* Start showing how the micro services communicate
+* Endpoints
+
+
+_*Milestone 3: April 6th*_
+
+*Student Responsible: MinhThao Dang*
+*System Feature:*
+* Android: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
+* iOS: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
+* Backend: 
+   1.	Have a well-defined response format for endpoints
+   2.	Integrate the microservices to work together (minimally: the Auth, the User, the Search and the FoodDoor)
+   3.	User interactions should be complete (leaving reviews, profile settings, etc.)
+
+*Development Environment:*
+* Set up Docker and NPM
+
+*Documentation:*
+* Start showing how the micro services communicate
+* Endpoints
