@@ -1,5 +1,10 @@
 _*Milestone 1: Feb 9th*_
 *Student Responsible:*
 *System Feature:*
+* Android: We will not be starting any front end until the back-end is well defined. The front end goals set for this milestone.
+* iOS: We will not be starting any front end until the back-end is well defined. The front end goals set for this milestone.
+* Backend:
 *Development Environment:*
+* Have Cassandra set up
 *Documentation:*
+* Issues
