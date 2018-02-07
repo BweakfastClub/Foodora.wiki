@@ -40,16 +40,46 @@ _*Milestone 3: April 6th*_
 
 *Student Responsible: MinhThao Dang*
 *System Feature:*
-* Android: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
-* iOS: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
+* Android: Have a basic skeleton and conceptual art for the User Interface ready for implementation (prototyping).
+* iOS: Have a basic skeleton and conceptual art for the User Interface ready for implementation (prototyping).
 * Backend: 
    1.	Have a well-defined response format for endpoints
    2.	Integrate the microservices to work together (minimally: the Auth, the User, the Search and the FoodDoor)
    3.	User interactions should be complete (leaving reviews, profile settings, etc.)
 
 *Development Environment:*
-* Set up Docker and NPM
+* Deploy onto cloud service
 
 *Documentation:*
-* Start showing how the micro services communicate
-* Endpoints
+
+
+_*Milestone 4: October 13th*_
+
+*Student Responsible: MinhThao Dang*
+*System Feature:*
+* Android: Basic Minimal Viable Product (MVP) complete.
+* iOS: Basic Minimal Viable Product (MVP) complete.
+* Backend: 
+  1.	Search functionality should be complete (find by text, filter by calories, filter macro nutrients, etc.)
+  2.	Investigate building profile and recommendation system
+
+*Development Environment:*
+*Documentation:*
+
+
+_*Milestone 5: November 17th*_
+
+*Student Responsible: MinhThao Dang*
+*System Feature:*
+* Android: All features should be completed.
+* iOS: All features should be completed.
+* Backend: Have finished recommendation syste,
+
+*Development Environment:*
+*Documentation:*
+
+No features should be added after this point. Testing and documentation is the main focus from this milestone until the next one (demo milestone).
+
+
+_*Milestone 5: December 8th*_
+PRODUCT COMPLETE.
