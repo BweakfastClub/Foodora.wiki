@@ -1,5 +1,8 @@
 The purpose of this page is to highlight the challenges and risks that may occur and that will need to be addressed or managed in building the system.
  
+*Risk Table*
+
+***
 
 *Engineering Challenges that will need to be addressed or managed in building the system*
 
@@ -9,10 +12,9 @@ There are a few engineering challenges that we predict could arise while buildin
 
 There are a couple organizational challenges that we predict could arise while building the system. The first one is that we will need to have a well-defined back-end before starting the front-end implementation. This means that if the back-end implementation gets delayed, then start of front-end implementation will also get delayed causing an organizational issue for the whole application.
 
-# What deployment challenges need to be addressed or managed in order to demonstrate progress and deploy the system to your customer?
+*Deployment Challenges*
 
-There are a couple deployment challenges that we predict could arise while building the system. One issue that will arise 
+There are a couple deployment challenges that we predict could arise while building the system. One issue that will arise is that we will need to have a set up a VM which costs money. Another challenge that could arise is that micro services will be hard to implement and deploy.
 
-a.	We need to get a VM which costs money
-b.	Micro services will be hard to implement and deploy
+
 
