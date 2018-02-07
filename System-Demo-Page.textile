@@ -1,0 +1,20 @@
+*Pages*
+# Sign in Page
+# Register Page
+# Account Information Page
+# Search Page for Recipes
+# Search Results Page
+# Recipe Details Page
+# Meal Plan Page
+# Meal Plan Page
+# Home Page
+# Pinned Page
+
+***
+
+*Storyboard Diagram*
+
+***
+
+*Sequence of Steps Explanation*
+
