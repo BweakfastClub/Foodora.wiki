@@ -1,5 +1,7 @@
 The purpose of this page is to identify the main deliverables at each milestone in terms of system features, development environment, and documentation.
 
+***
+
 _*Milestone 1: Feb 9th*_
 
 *Student Responsible: MinhThao Dang*
