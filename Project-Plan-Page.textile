@@ -18,11 +18,12 @@ _*Milestone 2: March 9th*_
 *System Feature:*
 * Android: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
 * iOS: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
-* Backend: 1.	Start defining and implementing the micro services-based architecture (separating authentication and user functionality)
-2.	Start using docker
-3.	Have well defined list of endpoints (perhaps unless we do graphql)
-4.	Have a complete Cassandra schema
-5.	Have testing framework up for API endpoints and unit tests
+* Backend: 
+   1.	Start defining and implementing the micro services-based architecture (separating authentication and user functionality)
+   2.	Start using docker
+   3.	Have well defined list of endpoints (perhaps unless we do graphql)
+   4.	Have a complete Cassandra schema
+   5.	Have testing framework up for API endpoints and unit tests
 
 
 *Development Environment:*
