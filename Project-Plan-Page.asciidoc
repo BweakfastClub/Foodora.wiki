@@ -1,5 +1,5 @@
 *Milestone 1: Feb 9th*
-*a.	System Feature: 
-*i.	Android: Nothing until backend is well defined
-*ii.	IOS: “
-*iii.	Backend: Authentication(jwt signing and validating), Add User, Delete User, Find All Users, Register, LogIn (Basic user functionality), 
+*Student Responsible:*
+*System Feature:*
+*Development Environment:*
+*Documentation:*
