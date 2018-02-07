@@ -1,15 +1,14 @@
 The purpose of this page is to highlight the challenges and risks that may occur while creating the system to make sure that the thought of possible solutions or changes will occur at the beginning of the project process (now).
  
-.What engineering challenges need to be addressed or managed in building the system?
+# What engineering challenges need to be addressed or managed in building the system?
 
 There are a few engineering challenged that we predict could arise while building the system. We plan on designing our back-end to work with micro services - this architecture is very hard to implement which we will have to consider when planning on the time dedicated to implement this. Along with this, one of the main functionalities of our application is that it will be able to recommend recipes to users based on their previous searches, pinned recipes and their given ratings and reviews. We will also have to address the difficulty level of implementing this feature. To have all the data we will be using for our application, we scraped data from a site that provided us with recipes, ingredients, preparation instructions, nutrients facts, reviews, etc. Because we have all this data, data cleansing will have to happen which will be very time consuming and challenging. The last engineering challenge that we will address later in the timeline of building this application is keeping the user interface of the Android and iOS application are consistent with each other.
 
-
-. What organizational challenges, in terms of your group and working environment need to be addressed or managed in order to build the system? 
+# What organizational challenges, in terms of your group and working environment need to be addressed or managed in order to build the system? 
 a.	We need to have a well-defined backend before starting front end
 i.	If back end gets delayed then start of front end gets delayed also
 
-. What deployment challenges need to be addressed or managed in order to demonstrate progress and deploy the system to your customer?
+# What deployment challenges need to be addressed or managed in order to demonstrate progress and deploy the system to your customer?
 a.	We need to get a VM which costs money
 b.	Micro services will be hard to implement and deploy
 
