@@ -1,5 +1,5 @@
 *Milestone 1: Feb 9th*
-*Student Responsible:*
-*System Feature:*
-*Development Environment:*
-*Documentation:*
+* *Student Responsible:*
+* *System Feature:*
+* *Development Environment:*
+* *Documentation:*
