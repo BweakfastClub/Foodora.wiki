@@ -4,6 +4,8 @@ _*Actors*_:
 * *Admin*: This actor manages the server.
 * *Developers*: This actor develops the system.
 
+***
+
 _*Use Cases*_:
 * *Register*: A user that is interested in having an account will be able to make one by providing a email and password. 
 * *Sign In*: Users with a pre-existing account can sign-in to their accounts.
