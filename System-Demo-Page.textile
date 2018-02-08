@@ -6,7 +6,6 @@
 # Search Results Page
 # Recipe Details Page
 # Meal Plan Page
-# Meal Plan Page
 # Home Page
 # Pinned Page
 
