@@ -6,4 +6,5 @@ We will use micro-service architecture broken down into 5 major services - Authe
 
 *Deployment Diagram* 
 
-!https://imgur.com/a/v4EgC!
+<br>
+![](https://imgur.com/a/v4EgC)
