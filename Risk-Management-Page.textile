@@ -2,6 +2,12 @@ The purpose of this page is to highlight the challenges and risks that may occur
  
 *Risk Table*
 
+| *RISK* | *IDENTIFIED* | *INVESTIGATING* | *MANAGED* | *CLOSED* |
+| Recommender System | X | | | |
+| NLP (Natural Language Processing) or other techniques to parse out inconsistent ingredients | X | | | |
+| Investigate micro service architecture | X | | | |
+| Investigate GraphQL and API Gateways | X | | | |
+
 ***
 
 *Engineering Challenges that will need to be addressed or managed in building the system*
