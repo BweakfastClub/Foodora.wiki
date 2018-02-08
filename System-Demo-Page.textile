@@ -25,6 +25,7 @@ _Sign In Screen --> Register Screen_
 This screen will require the user to enter fields needed to create an account. The required fields that will be on this screen are: name, username, email, password. The optional fields that will be on this screen are: dietary restrictions, weight, height, etc. There will also be the link t accept the terms and conditions for this application. When all required fields are filled out, the user will press the "Sign Up" button to proceed to the Search Screen.
 
 _Register Screen --> Search Screen_
-_
+_Sign In Screen --> Search Screen_
+The search screen will allow the user to search for a recipe by using keywords as well as filtering the search with 
 
 
