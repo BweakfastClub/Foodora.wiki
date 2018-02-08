@@ -14,3 +14,7 @@ _*Use Cases*_:
 * *Recommend*: Users with an account will get recommended recipes based on dietary restrictions, previous searches, pinned recipes, and ratings and reviews of other recipes.
 * *Meal Planning*: Users with an account can plan their daily meals based on their fitness goals set in their account settings and the system will recommend them meals based on the information given by the user.
 * *Sign Out*: Users signed into their account can sign out.
+
+***
+
+*Use Case Diagram*
