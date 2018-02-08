@@ -18,3 +18,13 @@
 
 *Sequence of Steps Explanation*
 
+_Sign In Screen_
+Upon initial open of the application, the sign in screen will appear that will give the option for a user with a pre-existing account to sign into their account. In this screen a user without an account will also be able to register and create a new account.
+
+_Sign In Screen --> Register Screen_
+This screen will require the user to enter fields needed to create an account. The required fields that will be on this screen are: name, username, email, password. The optional fields that will be on this screen are: dietary restrictions, weight, height, etc. There will also be the link t accept the terms and conditions for this application. When all required fields are filled out, the user will press the "Sign Up" button to proceed to the Search Screen.
+
+_Register Screen --> Search Screen_
+_
+
+
