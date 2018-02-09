@@ -9,7 +9,7 @@ Github Repository link: https://github.com/BwekfastClub
 * Kyle Kung (7909560) - kkung065@uottawa.ca
 * Brandon Danis (7344787) - bdani093@uottawa.ca
 * Rushil Perera (7747717) - rpere024@uottawa.ca
-* Princejeet Singh - 
+* Princejeet Singh (7736952)- 
 
 *Team Roles:*
 * Project Manager MinhThao Dang
@@ -26,7 +26,7 @@ The system we plan on creating is a recipe recommender. This system will provide
 
 *Our Client:*
 Our client for our capstone is Peng Liu. Peng is an alumni from uOttawa who graduated from Software Engineering. He heard about our capstone starting this semester and approached us with an idea that he wanted us to create. Peng is interested in learning how to cook, as well as keeping track of his health choices through the meals he chooses to make every day. 
-Client Email: Pengliu12@gmail.com
-Client Phone Number: 6138627364
+_Client Email: Pengliu12@gmail.com_
+_Client Phone Number: 6138627364_
 
 
