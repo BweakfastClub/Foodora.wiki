@@ -22,9 +22,11 @@ Github Repository link: https://github.com/BwekfastClub
 * Lead Developer for Backend Component: Kyle Kung
 
 *Project Description:*
+
 The system we plan on creating is a recipe recommender. This system will provide recipes for users as well as help users choose the meals they can make based on their health goals. This system will be able to analyze and remember the previous searches and interest of a user and recommend recipes for the user.
 
 *Our Client:*
+
 Our client for our capstone is Peng Liu. Peng is an alumni from uOttawa who graduated from Software Engineering. He heard about our capstone starting this semester and approached us with an idea that he wanted us to create. Peng is interested in learning how to cook, as well as keeping track of his health choices through the meals he chooses to make every day. 
 _Client Email: Pengliu12@gmail.com_
 _Client Phone Number: 6138627364_
