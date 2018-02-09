@@ -5,10 +5,10 @@ Team name: Bwekfast Club
 Github Repository link: https://github.com/BwekfastClub
 
 *Team Members:*
-* MinhThao Dang - mdang099@uottawa.ca (7691492)
-* Kyle Kung - kkung065@uottawa.ca (7909560)
-* Brandon Danis - bdani093@uottawa.ca (7344787)
-* Rushil Perera - rpere024@uottawa.ca (7747717)
+* MinhThao Dang (7691492) - mdang099@uottawa.ca
+* Kyle Kung (7909560) - kkung065@uottawa.ca
+* Brandon Danis (7344787) - bdani093@uottawa.ca
+* Rushil Perera (7747717) - rpere024@uottawa.ca
 * Princejeet Singh - 
 
 *Team Roles:*
