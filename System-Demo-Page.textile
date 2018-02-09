@@ -31,6 +31,12 @@ _Search Screen --> Search Results Page_
 The search results page will show the results of what the user searched in the previous page. This page will have fields that will allow the user to filter their search furter as well as also have recipe recommendations.
 
 _Search Results Page --> Recipe Details Page_
- 
+The recipe results page will show all details about the recipe that the user chose to look at either from the search page or from the recommendations. This page will display the name, ingredients, steps to make, rating, and reviews of the recipe.
+
+_Meal Plan Page_
+This page will 
+
+_Pinned Page_
+The pinned recipe page will show the recipes that the user saved to look at in an a fast and easy way.
 
 
