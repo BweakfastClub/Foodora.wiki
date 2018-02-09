@@ -1,0 +1,10 @@
+For deployment and dependency management, we will be using Docker and NPM (Node Package Manager). With Docker, we  will be using it to keep a consistent development environment as well as also be responsible for installing and launching the Cassandra database. Additionally, we will be using NPM for library management.
+
+
+*Dependencies:*
+* bcrypt for salting and hashing password
+* cassandra driver for connecting nodejs to cassandra
+* express for routing
+* json web tokens for managing session, authentication, and authorization
+* eslint for managing code consistency
+* eslint for managing code consistency
