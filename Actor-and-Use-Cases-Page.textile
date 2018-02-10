@@ -1,8 +1,7 @@
 _*Actors*_:
 * *User with Account*: This actor has an account on the system which will give them access to all features developed in the application.
-* *User without an Account*: This actor does not have an account on the system which will only give them access to search recipes.
+* *User without an Account*: This actor does not have an account on the system which will only give them access to search recipes and will have the option to register for an account.
 * *Admin*: This actor manages the server.
-* *Developers*: This actor develops the system.
 
 ***
 
