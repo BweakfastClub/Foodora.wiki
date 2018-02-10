@@ -2,16 +2,18 @@
 # Sign in Page
 # Register Page
 # Home Page
-# Account Information Page
-# Search Page for Recipes
+# Profile Page
+# Search Page
 # Search Results Page
 # Recipe Details Page
 # Meal Plan Page
-# Pinned Page
+# Pinned Recipes Page
 
 ***
 
 *Storyboard Diagram*
+
+!https://i.imgur.com/TFpRmeU.jpg!
 
 ***
 
