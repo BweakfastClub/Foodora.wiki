@@ -18,4 +18,4 @@ _*Use Cases*_:
 ***
 
 *Use Case Diagram*
-!(https://i.imgur.com/xfLAIog.jpg)!
+!https://i.imgur.com/u5zzcf1.jpg(Deployment diagram)!
