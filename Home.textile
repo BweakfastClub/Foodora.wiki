@@ -14,12 +14,14 @@ Github Repository link: https://github.com/BwekfastClub
 *Team Roles:*
 * Project Manager MinhThao Dang
 * Business Analyst: MinhThao Dang
-* QA Manager: Rushil Perera
+* QA Manager: Princejeet Singh
 * Build Manager: Brandon Danis
 * Architect: Kyle Kung
 * Lead Developer for Android Component: Rushil Perera
 * Lead Developer for iOS Component: Brandon Danis
 * Lead Developer for Backend Component: Kyle Kung
+* Backend Developer: MinhThao Dang
+* Backend Developer: Princejeet Singh
 
 *Project Description:*
 
