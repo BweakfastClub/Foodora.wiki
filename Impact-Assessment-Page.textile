@@ -1,16 +1,20 @@
 *Legal Issues* – Are there any applicable laws or legislation that will be relevant to the use and/or the construction of the system you are building?
 
-None that we are aware of.
+There are no legal issues that we are aware of.
 
 ***
 
 *Standards* – What technical standards are relevant to the software system you will build?  These could be government standards, industry standards, or even just conventions that are followed in the market for your system.  Be sure to clearly identify what type of standard you are talking about and who is the relevant authority for the standard.
 
+_Conventional Standards:_
+We will be creating a mobile application that will be compatible with both Android OS and iOS. The function of the system will be consistent on both operating systems. The application will be efficient and easy for the user to use.
+
+
 ***
 
 *Liability Issues* – What is the potential for liability either to yourself or your customer or users of the system, if it is misused or has flaws?
 
-We will have a terms of service that the user has to sign stating that our application cannot guarantee that meals made using our recipes will be completely void any of the user’s dietary restrictions.
+A potential liability issue with our system is the potential of consumer hard due to their own dietary restrictions. To solve this, we will have a terms of service that the user has to agree to stating that our application cannot guarantee that meals made using our recipes will be completely void any of the user’s dietary restrictions.
 
 ***
 
@@ -28,4 +32,4 @@ The user community that is associated with Foodora will be a wide range of users
 
 *Financial Impact* – What are the financial costs of deploying and supporting the system for yourself, the customer, users, and society as a whole?
 
-We may have to pay money to get a VM.
+A financial costs we may have to deal with is paying money to get a VM.
