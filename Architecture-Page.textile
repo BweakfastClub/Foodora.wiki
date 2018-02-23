@@ -2,7 +2,7 @@ The purpose of the Architecture Page is to define the processes and components o
  
 *Foodora Architecture*
 
-We will use micro-service architecture broken down into 5 major services - Authentication and authorization, user interaction, API gateway, mart recommendation and search. We will also be using Docker and NPM (Node Package Manager) for dependency  management. On the database front, we will be using Cassandra.
+We are using micro-service architecture that is broken down into 5 major services - Authentication and authorization, user interaction, API gateway, mart recommendation and search. We will also be using Docker and NPM (Node Package Manager) for dependency  management. On the database front, we will be using Cassandra.
 
 ***
 
