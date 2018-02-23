@@ -4,13 +4,6 @@ Project name idea: Foodora
 Team name: Bwekfast Club
 Github Repository link: https://github.com/BwekfastClub
 
-*Team Members:*
-* MinhThao Dang (7691492) - mdang099@uottawa.ca
-* Kyle Kung (7909560) - kkung065@uottawa.ca
-* Brandon Danis (7344787) - bdani093@uottawa.ca
-* Rushil Perera (7747717) - rpere024@uottawa.ca
-* Princejeet Singh (7736952) - psand057@uottawa.ca
-
 *Team Roles:*
 * Project Manager MinhThao Dang
 * Business Analyst: MinhThao Dang
@@ -30,7 +23,4 @@ The system we plan on creating is a recipe recommender. This system will provide
 *Our Client:*
 
 Our client for our capstone is Peng Liu. Peng is an alumni from uOttawa who graduated from Software Engineering. He heard about our capstone starting this semester and approached us with an idea that he wanted us to create. Peng is interested in learning how to cook, as well as keeping track of his health choices through the meals he chooses to make every day which is why he is interested in this project. Along with this, Peng noticed that on the market, there many applications where you can search up the nutritional facts of food, however, not many applications where you can enter you nutritional goals and it will give you set meals that fit within those goals well. Peng thinks this application would be useful to him as well as many other users in society for both those who do have an interest in health and fitness and those who do not. He is driven to give us requirements that will make this application successful on the market. 
-_Client Email: Pengliu12@gmail.com_
-_Client Phone Number: 6138627364_
-
 
