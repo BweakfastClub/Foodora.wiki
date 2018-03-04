@@ -5,8 +5,7 @@ The purpose of this page is to highlight the challenges and risks that may occur
 | *RISK* | *IDENTIFIED* | *INVESTIGATING* | *MANAGED* | *CLOSED* |
 | Recommender System | X | | | |
 | NLP (Natural Language Processing) or other techniques to parse out inconsistent ingredients | X | | | |
-| Investigate micro service architecture | X | | | |
-| Investigate GraphQL and API Gateways | X | | | |
+| Investigate GraphQL | X | | | |
 
 ***
 
