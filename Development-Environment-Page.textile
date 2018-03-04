@@ -2,7 +2,7 @@ The purpose of the Development Environment Page is to list the simple instructio
 
 *Development Environment*
 
-For deployment and dependency management, we will be using Docker and NPM (Node Package Manager). With Docker, we  will be using it to keep a consistent development environment as well as also be responsible for installing and launching the Cassandra database. Additionally, we will be using NPM for library management.
+For deployment and dependency management, we will be using Docker and NPM (Node Package Manager). With Docker, we  will be using it to keep a consistent development environment as well as also be responsible for installing and launching the Cassandra database. Additionally, we will be using NPM for library management. Microsoft Ajure will be running Ubuntu version 16.04.
 
 *Dependencies:*
 * bcrypt for salting and hashing password
