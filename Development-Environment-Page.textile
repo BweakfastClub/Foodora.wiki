@@ -4,10 +4,19 @@ The purpose of the Development Environment Page is to list the simple instructio
 
 For deployment and dependency management, we will be using Docker and NPM (Node Package Manager). With Docker, we  will be using it to keep a consistent development environment as well as also be responsible for installing and launching the Cassandra database. Additionally, we will be using NPM for library management.
 
-
 *Dependencies:*
 * bcrypt for salting and hashing password
 * cassandra driver for connecting nodejs to cassandra
 * express for routing
 * json web tokens for managing session, authentication, and authorization
 * eslint for managing code consistency
+
+*Instructions to Set Up Development Environment:*
+# ("NPM Install":www.npmjs.com)
+# Type npm Install
+# ("Install Docker":www.docker.com)
+# SetUp Docker with Cassandra
+# Use "docker pull cassandra" command
+# Start Cassandra with the appropriate ports
+# Use "docker run --name cass-db -p 127.0.0.1:9042:9042 -p 127.0.0.1:9160:9160 -d cassandra" command
+# After all dependencies are installed, type node index.js
