@@ -11,4 +11,3 @@ For deployment and dependency management, we will be using Docker and NPM (Node 
 * express for routing
 * json web tokens for managing session, authentication, and authorization
 * eslint for managing code consistency
-* eslint for managing code consistency
