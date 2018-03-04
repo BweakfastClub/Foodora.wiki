@@ -1,6 +1,6 @@
 *Legal Issues* – Are there any applicable laws or legislation that will be relevant to the use and/or the construction of the system you are building?
 
-There are no legal issues that we are aware of.
+PIPEDA
 
 ***
 
