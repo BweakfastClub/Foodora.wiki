@@ -1,1 +1,3 @@
-Requirements Page
+**Functional Requirements**
+
+**Non-Functional Requirements**
