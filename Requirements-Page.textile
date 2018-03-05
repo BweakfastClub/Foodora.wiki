@@ -1,25 +1,17 @@
-*About*
-
-Identify and manage the most essential requirements. 
-* The point of this section is to list and identify requirements.  It is not necessary to include a myriad of details that may evolve over time, as long as the essential requirements have been identified and it is clear how they are being managed.
-* It is sufficient to have a numbered list of the essential requirements for this project on your wiki page with a brief precise “testable” definition of each requirement (often a sentence will suffice, no more than a short paragraph. The list should include both functional and non-functional requirements.
-* If you prefer, or if your client insists, you could decide to use instead third party tool to manage requirements; use a requirement label to track as issues: or use a product backlog to manage user stories/features.
-
-Test Data and Critical Scenarios
-
-* Identify the data that the customer will be providing, or you will be building to test and verify the system throughout the project lifecycle. If it is not currently available, identify the process and schedule by which it will be made available (and label it as a “Risk” in your list of issues).
-* Please note that you and your customer cannot have possibly come to a common understanding of the requirements, unless you have agreed upon the test cases and sample data that will be used to verify requirements have been met.  It is essential that you start building up these test cases and sample data early.
-* Identify two or three critical scenarios and define example data for them that will be used to start work on test cases.  You do not have to provide test cases in this milestone, but you should use the scenarios and example data to illustrate your analysis of the requirements.
-
-
 **Functional Requirements**
+* The system shall allow users without an account to search for recipes
+* The system shall allow users to create accounts
+* The system shall allow users with an account to store preferences for their accounts
+* The system  shall allow users to search for recipes with custom filtering
+* The system shall allow users with accounts to pin their favourite recipes
+* The system shall allow users with accounts to rate recipes
+* The system shall allow users with accounts to review recipes
+
 
 ***
 
+
 **Non-Functional Requirements**
-
-Define and specify these as issues, or as documents in source control, or on your requirements page.
-
-For each Non-Functional Requirement, describe your strategy for addressing them:
-* from a design point of view (how do you plan to design and build the system to address the requirement) and
-* from a testing point of view (how do you plan to verify that the requirement is met).
+* The system shall store user account information in encrypted form
+* The system shall log user queries
+* The system shall have a 99.9% response times of under BLAH
