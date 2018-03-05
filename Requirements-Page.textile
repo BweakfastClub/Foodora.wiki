@@ -17,3 +17,9 @@ Test Data and Critical Scenarios
 ***
 
 **Non-Functional Requirements**
+
+Define and specify these as issues, or as documents in source control, or on your requirements page.
+
+For each Non-Functional Requirement, describe your strategy for addressing them:
+* from a design point of view (how do you plan to design and build the system to address the requirement) and
+* from a testing point of view (how do you plan to verify that the requirement is met).
