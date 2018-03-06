@@ -22,8 +22,8 @@ _*Milestone 2: March 9th*_
 
 *Student Responsible: MinhThao Dang*
 *System Feature:*
-* Android: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
-* iOS: We will not be starting any front end until the back-end is well defined. Must know how objects are modelled in the back end. No front end goals set for this milestone.
+* Android: Have a basic skeleton and conceptual art for the User Interface ready for implementation (prototyping).
+* iOS: Have a basic skeleton and conceptual art for the User Interface ready for implementation (prototyping).
 * Backend: 
    1.	Start defining and implementing the micro services-based architecture (separating authentication and user functionality)
    2.	Start using docker
@@ -44,8 +44,8 @@ _*Milestone 3: April 6th*_
 
 *Student Responsible: MinhThao Dang*
 *System Feature:*
-* Android: Have a basic skeleton and conceptual art for the User Interface ready for implementation (prototyping).
-* iOS: Have a basic skeleton and conceptual art for the User Interface ready for implementation (prototyping).
+* Android: Have consistent meetings with client and have constant UI changes being made as desired by client.
+* iOS: Have consistent meetings with client and have constant UI changes being made as desired by client.
 * Backend: 
    1.	Have a well-defined response format for endpoints
    2.	Integrate the microservices to work together (minimally: the Auth, the User, the Search and the FoodDoor)
