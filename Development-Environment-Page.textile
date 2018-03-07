@@ -12,7 +12,7 @@ For deployment and dependency management, we will be using Docker and NPM (Node 
 * eslint for managing code consistency
 
 *Instructions to Set Up Development Environment:*
-# ("NPM Install":www.npmjs.com)
+# ("Install NPM":https://www.npmjs.com/)
 # Type npm Install
 # ("Install Docker":www.docker.com)
 # SetUp Docker with Cassandra
