@@ -11,9 +11,11 @@ For deployment and dependency management, we will be using Docker and NPM (Node 
 * json web tokens for managing session, authentication, and authorization
 * eslint for managing code consistency
 
+***
+
 *Instructions to Set Up Development Environment:*
 # ("Node Install":https://nodejs.org/en/)
-# clone the repo and go to it
+# Clone the repo
 # Type npm Install
 # ("Install Docker":https://www.docker.com/)
 # SetUp Docker with Cassandra
