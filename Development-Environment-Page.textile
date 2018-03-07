@@ -13,6 +13,7 @@ For deployment and dependency management, we will be using Docker and NPM (Node 
 
 *Instructions to Set Up Development Environment:*
 # ("Node Install":https://nodejs.org/en/)
+# clone the repo and go to it
 # Type npm Install
 # ("Install Docker":www.docker.com)
 # SetUp Docker with Cassandra
