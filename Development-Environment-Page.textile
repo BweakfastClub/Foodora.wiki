@@ -20,6 +20,5 @@ For deployment and dependency management, we will be using Docker and NPM (Node 
 # ("Install Docker":https://www.docker.com/get-docker)
 # SetUp Docker with Cassandra
 # Use "docker pull cassandra" command
-# Start Cassandra with the appropriate ports
-# Use "docker run --name cass-db -p 127.0.0.1:9042:9042 -p 127.0.0.1:9160:9160 -d cassandra" command
+# Start Cassandra with the appropriate ports and use "docker run --name cass-db -p 127.0.0.1:9042:9042 -p 127.0.0.1:9160:9160 -d cassandra" command
 # After all dependencies are installed, type node index.js
