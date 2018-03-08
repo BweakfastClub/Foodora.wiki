@@ -1,19 +1,13 @@
 *Pages*
-# Sign in Page
-# Register Page
-# Home Page
-# Profile Page
-# Search Page
-# Search Results Page
-# Recipe Details Page
-# Meal Plan Page
-# Pinned Recipes Page
-
-***
-
-*Storyboard Diagram*
-
-!https://i.imgur.com/TFpRmeU.jpg!
+1. Sign in Page
+1. Register Page
+1. Home Page
+1. Profile Page
+1. Search Page
+1. Search Results Page
+1. Recipe Details Page
+1. Meal Plan Page
+1. Pinned Recipes Page
 
 ***
 
@@ -40,5 +34,21 @@ This page will
 
 _Pinned Page_
 The pinned recipe page will show the recipes that the user saved to look at in an a fast and easy way.
+
+***
+
+*Android Screenshots*
+
+_Log In Screen_
+![Imgur](https://i.imgur.com/cRtzmBZ.jpg)!
+
+_Register Screen_
+![]([Imgur](https://i.imgur.com/idIHxbb.jpg))
+
+_Log In Screen_
+![]([Imgur](https://i.imgur.com/6ov3QyL.jpg))
+
+
+*iOS Screenshots*
 
 
