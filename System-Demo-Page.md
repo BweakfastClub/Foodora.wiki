@@ -30,7 +30,7 @@ _Search Results Page --> Recipe Details Page_
 The recipe results page will show all details about the recipe that the user chose to look at either from the search page or from the recommendations. This page will display the name, ingredients, steps to make, rating, and reviews of the recipe.
 
 _Meal Plan Page_
-This page will 
+
 
 _Pinned Page_
 The pinned recipe page will show the recipes that the user saved to look at in an a fast and easy way.
@@ -38,7 +38,7 @@ The pinned recipe page will show the recipes that the user saved to look at in a
 ***
 
 **Android Screenshots**
-![Imgur](https://i.imgur.com/eZkoReC.jpg)!
+![Imgur](https://i.imgur.com/eZkoReC.jpg=100x20)
 
 **iOS Screenshots**
 
