@@ -5,7 +5,8 @@ User table consists of: email, name, password(salted and hashed), liked recipes,
 Recipe table consists of: ingredients, title, id, nutrition, servings.
 Review table consists of: ratings, id, user id, text review.
 
-`[
+```
+[
    {
       "id":152211,
       "ingredients":[
@@ -214,7 +215,8 @@ Review table consists of: ratings, id, user id, text review.
       "cookMinutes":50,
       "readyMinutes":0
    } ...
-]`
+]
+```
 
 ***
 
