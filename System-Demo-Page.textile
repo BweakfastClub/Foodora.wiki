@@ -1,4 +1,4 @@
-*Pages*
+**Pages**
 1. Sign in Page
 1. Register Page
 1. Home Page
@@ -11,7 +11,7 @@
 
 ***
 
-*Sequence of Steps Explanation*
+**Sequence of Steps Explanation**
 
 _Sign In Screen_
 Upon initial open of the application, the sign in screen will appear that will give the option for a user with a pre-existing account to sign into their account. In this screen a user without an account will also be able to register and create a new account.
@@ -38,7 +38,7 @@ The pinned recipe page will show the recipes that the user saved to look at in a
 ***
 
 **Android Screenshots**
-
+![Imgur](https://i.imgur.com/eZkoReC.jpg)!
 
 **iOS Screenshots**
 
