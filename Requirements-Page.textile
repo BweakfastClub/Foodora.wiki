@@ -21,19 +21,17 @@
 
 *_Testable Definitions_*
 
-Functional Requirements
-# The system shall allow users without an account to search for recipes
-# The system shall allow users to create accounts
-# The system shall allow users with an account to store preferences for their accounts
-# The system  shall allow users to search for recipes with custom filtering
-# The system shall allow users with accounts to pin their favourite recipes
-# The system shall allow users with accounts to rate recipes
-# The system shall allow users with accounts to review recipes
-
-**Non-Functional Requirements**
-# The system shall store user account information in encrypted form
-# The system shall log user queries for at least one week
-# The system shall have a 99.9% response times of under BLAH
+| *REQUIREMENT* | *TESTABLE DEFINITION* |
+| The system shall allow users without an account to search for recipes | X |
+| The system shall allow users to create accounts | X |
+| The system shall allow users with an account to store preferences for their accounts | X |
+| The system  shall allow users to search for recipes with custom filtering | X |
+| The system shall allow users with accounts to pin their favourite recipes | X |
+| The system shall allow users with accounts to rate recipes | X |
+| The system shall allow users with accounts to review recipes | X |
+| The system shall store user account information in encrypted form | X |
+| The system shall log user queries for at least one week | X |
+| The system shall have a 99.9% response times of under BLAH | X |
 
 
 ***
