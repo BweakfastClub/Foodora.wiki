@@ -22,16 +22,16 @@
 *_Testable Definitions_*
 
 | *REQUIREMENT* | *TESTABLE DEFINITION* |
-| The system shall allow users without an account to search for recipes | X |
-| The system shall allow users to create accounts | X |
-| The system shall allow users with an account to store preferences for their accounts | X |
-| The system  shall allow users to search for recipes with custom filtering | X |
-| The system shall allow users with accounts to pin their favourite recipes | X |
-| The system shall allow users with accounts to rate recipes | X |
-| The system shall allow users with accounts to review recipes | X |
-| The system shall store user account information in encrypted form | X |
-| The system shall log user queries for at least one week | X |
-| The system shall have a 99.9% response times of under BLAH | X |
+| The system shall allow users without an account to search for recipes | This requirement will be tested using integration and UI testing |
+| The system shall allow users to create accounts | This requirement will be tested using integration and UI testing |
+| The system shall allow users with an account to store preferences for their accounts | This requirement will be tested using and UI integration testing |
+| The system  shall allow users to search for recipes with custom filtering | This requirement will be tested using integration and UI testing |
+| The system shall allow users with accounts to pin their favourite recipes | This requirement will be tested using integration and UI testing |
+| The system shall allow users with accounts to rate recipes | This requirement will be tested using integration and UI testing |
+| The system shall allow users with accounts to review recipes | This requirement will be tested using integration and UI testing |
+| The system shall store user account information in encrypted form | This requirement will be tested using integration and unit testing |
+| The system shall log user queries for at least one week | This requirement will be tested using integration and unit testing |
+| The system shall have a 99.9% response times of under 0.5 seconds | This requirement will be tested using performance and unit testing |
 
 
 ***
