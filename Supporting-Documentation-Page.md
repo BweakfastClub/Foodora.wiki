@@ -65,3 +65,5 @@ Data Scraping Algorithm:
 With scraping, it will use a bunch of threads all inside a thread pool (so as to not overload the allrecipes server) which has all recipe categories predetermined. The scraper goes through the page count of each category to make it simpler to go through and retrieves each recipe asynchronously. After that, it uses channels to communicate with the reviews scraper when a recipe is retrieved, and passes a recipeID so it knows what set of reviews to get next.
 
 Example using the example data:
+
+![]([Imgur](https://i.imgur.com/zgiKvED.png))
