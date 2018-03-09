@@ -1,4 +1,4 @@
-*_Identify and Manage Most Essential Requirements_*
+*Requirements*
 
 **Functional Requirements**
 # The system shall allow users without an account to search for recipes
@@ -43,8 +43,7 @@ Functional Requirements
 
 **Test Data**
 
-
-Identify the data that the customer will be providing, or you will be building to test and verify the system throughout the project lifecycle. If it is not currently available, identify the process and schedule by which it will be made available (and label it as a “Risk” in your list of issues).
+The following is an example of the data that we will be using to test and verify the system throughout the project lifecycle.
 
 <pre><code>{
    email: "user@email.com",
