@@ -60,6 +60,7 @@ The searching requirement is one of the critical scenarios in our system.
 
 Requirements that are addressed by it:
 # The system shall allow users without an account to search for recipes
+# The system shall allow users with an account to store preferences for their accounts
 # The system  shall allow users to search for recipes with custom filtering
 # The system shall allow users with accounts to pin their favourite recipes
 
@@ -67,30 +68,41 @@ Actors it is relevant to:
 * User with an account
 * User without an account
 
-Preconditions: The user must have an account in the system.
-Restrictions: 
+Preconditions: The user must have the application open.
+Restrictions: The user must be connected to the internet.
+
 Define clearly the "normal" flow of interactions with the system:
-Identify the variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
+Search:
+
+Variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
+* No search results when user is trying to search: There will be a doodle informing the user that there were no such results for what they are searching.
+
+
 Illustrate the normal flow (and variations) with an example using the sample data from one or more of your critical scenarios. (If the illustration will be shown in your user interface mockups, simply reference which screen shot should be looked at)
 
 
-Critical Scenario 2: Meal Planning
+</br>Critical Scenario 2: Meal Planning
 
 Requirements that are addressed by it:
-# The system shall allow users without an account to search for recipes
 # The system shall allow users to create accounts
 # The system shall allow users with an account to store preferences for their accounts
-# The system  shall allow users to search for recipes with custom filtering
-# The system shall allow users with accounts to pin their favourite recipes
 # The system shall allow users with accounts to rate recipes
-# The system shall allow users with accounts to review recipes
 
 Actors it is relevant to:
 * User with an account
 
 Preconditions: The user must have an account in the system
-Restrictions:
+Restrictions: The user cannot use this feature without an account and the user must be connected to the internet
+
 Define clearly the "normal" flow of interactions with the system:
+Sign In:
+Change Account Settings:
+Recommend:
+Meal Planning:
+
 Identify the variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
+* The user puts in daily caloric intake that are too restrictive, we will not be able to recommend any meals
+* Dietary are too restrictive
+
 Illustrate the normal flow (and variations) with an example using the sample data from one or more of your critical scenarios. (If the illustration will be shown in your user interface mockups, simply reference which screen shot should be looked at)
 
