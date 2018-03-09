@@ -1,24 +1,22 @@
 *Requirements*
 
 **Functional Requirements**
+
 | *REQUIREMENT ID* | *REQUIREMENT DEFINITION* |
 | F1 | The system shall allow users without an account to search for recipes |
 | F2 | The system shall allow users to create accounts |
-| F2 | The system shall allow users to create accounts |
-| F2 | The system shall allow users to create accounts |
-| F2 | The system shall allow users to create accounts |
-# The system shall allow users to create accounts
-# The system shall allow users with an account to store preferences for their accounts
-# The system  shall allow users to search for recipes with custom filtering
-# The system shall allow users with accounts to pin their favourite recipes
-# The system shall allow users with accounts to rate recipes
-# The system shall allow users with accounts to review recipes
-
+| F3 | The system shall allow users with an account to store preferences for their accounts |
+| F4 | The system  shall allow users to search for recipes with custom filtering |
+| F5 | The system shall allow users with accounts to pin their favourite recipes |
+| F6 | The system shall allow users with accounts to rate recipes |
+| F7 |  The system shall allow users with accounts to review recipes |
 
 **Non-Functional Requirements**
-# The system shall store user account information in encrypted form
-# The system shall log user queries
-# The system shall have a 99.9% response times of under 0.5 seconds
+
+| *REQUIREMENT ID* | *REQUIREMENT DEFINITION* |
+| NF1 | The system shall store user account information in encrypted form |
+| NF2 | The system shall log user queries |
+| NF3 | The system shall have a 99.9% response times of under 0.5 seconds |
 
 
 ***
@@ -26,17 +24,17 @@
 
 *_Testable Definitions_*
 
-| *REQUIREMENT* | *TESTABLE DEFINITION* |
-| The system shall allow users without an account to search for recipes | This requirement will be tested using integration and UI testing |
-| The system shall allow users to create accounts | This requirement will be tested using integration and UI testing |
-| The system shall allow users with an account to store preferences for their accounts | This requirement will be tested using and UI integration testing |
-| The system  shall allow users to search for recipes with custom filtering | This requirement will be tested using integration and UI testing |
-| The system shall allow users with accounts to pin their favourite recipes | This requirement will be tested using integration and UI testing |
-| The system shall allow users with accounts to rate recipes | This requirement will be tested using integration and UI testing |
-| The system shall allow users with accounts to review recipes | This requirement will be tested using integration and UI testing |
-| The system shall store user account information in encrypted form | This requirement will be tested using integration and unit testing |
-| The system shall log user queries for at least one week | This requirement will be tested using integration and unit testing |
-| The system shall have a 99.9% response times of under 0.5 seconds | This requirement will be tested using performance and unit testing |
+| *REQUIREMENT ID* | *TESTABLE DEFINITION* |
+| F1 | This requirement will be tested using integration and UI testing |
+| F2 |
+| F3 | This requirement will be tested using and UI integration testing |
+| F4 | This requirement will be tested using integration and UI testing |
+| F5 | This requirement will be tested using integration and UI testing |
+| F6 | This requirement will be tested using integration and UI testing |
+| F7 | This requirement will be tested using integration and UI testing |
+| NF1 | This requirement will be tested using integration and unit testing |
+| NF2 | This requirement will be tested using integration and unit testing |
+| NF3 | This requirement will be tested using performance and unit testing |
 
 
 ***
