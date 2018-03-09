@@ -73,6 +73,8 @@ Register
 
 <img src="https://i.imgur.com/hbQttpl.png" width="250">
 
+App Skeleton
+
 <img src="https://imgur.com/qTPfyZJ.png" width="250">
 <img src="https://imgur.com/72x4P8Y.png" width="250">
 <img src="https://imgur.com/noifGIx.png" width="250">
