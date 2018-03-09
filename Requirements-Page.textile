@@ -26,8 +26,8 @@
 
 | *REQUIREMENT ID* | *TESTABLE DEFINITION* |
 | F1 | This requirement will be tested using integration and UI testing |
-| F2 |
-| F3 | This requirement will be tested using and UI integration testing |
+| F2 | This requirement will be tested using integration and UI testing |
+| F3 | This requirement will be tested using integration and UI testing |
 | F4 | This requirement will be tested using integration and UI testing |
 | F5 | This requirement will be tested using integration and UI testing |
 | F6 | This requirement will be tested using integration and UI testing |
@@ -60,6 +60,24 @@ The searching requirement is one of the critical scenarios in our system.
 
 Requirements that are addressed by it:
 # The system shall allow users without an account to search for recipes
+# The system  shall allow users to search for recipes with custom filtering
+# The system shall allow users with accounts to pin their favourite recipes
+
+Actors it is relevant to:
+* User with an account
+* User without an account
+
+Preconditions: The user must have an account in the system.
+Restrictions: 
+Define clearly the "normal" flow of interactions with the system:
+Identify the variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
+Illustrate the normal flow (and variations) with an example using the sample data from one or more of your critical scenarios. (If the illustration will be shown in your user interface mockups, simply reference which screen shot should be looked at)
+
+
+Critical Scenario 2: Meal Planning
+
+Requirements that are addressed by it:
+# The system shall allow users without an account to search for recipes
 # The system shall allow users to create accounts
 # The system shall allow users with an account to store preferences for their accounts
 # The system  shall allow users to search for recipes with custom filtering
@@ -69,23 +87,8 @@ Requirements that are addressed by it:
 
 Actors it is relevant to:
 * User with an account
-* User without an account
 
-Preconditions:
-Restrictions:
-Define clearly the "normal" flow of interactions with the system:
-Identify the variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
-Illustrate the normal flow (and variations) with an example using the sample data from one or more of your critical scenarios. (If the illustration will be shown in your user interface mockups, simply reference which screen shot should be looked at)
-
-
-Critical Scenario 2: Meal Planning
-
-Requirements that are addressed by it:
-Actors it is relevant to:
-* User with an account
-* User without an account
-
-Preconditions:
+Preconditions: The user must have an account in the system
 Restrictions:
 Define clearly the "normal" flow of interactions with the system:
 Identify the variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
