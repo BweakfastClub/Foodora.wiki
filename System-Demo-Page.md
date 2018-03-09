@@ -66,6 +66,9 @@ Search Screen
 **iOS Screenshots**
 
 Login
+
 <img src="https://i.imgur.com/WX6RK4i.png" width="250">
 
+Register
 
+<img src="https://i.imgur.com/hbQttpl.png" width="250">
