@@ -46,13 +46,11 @@ Functional Requirements
 
 Identify the data that the customer will be providing, or you will be building to test and verify the system throughout the project lifecycle. If it is not currently available, identify the process and schedule by which it will be made available (and label it as a “Risk” in your list of issues).
 
-<pre><code>
-{
+<pre><code>{
    email: "user@email.com",
    name: "user",
    password: "1234"
-}
-</code></pre>
+}</code></pre>
 
 **Critical Scenarios**
 
