@@ -66,4 +66,4 @@ With scraping, it will use a bunch of threads all inside a thread pool (so as to
 
 Example using the example data:
 
-![]([Imgur](https://i.imgur.com/zgiKvED.png))
+[Imgur](https://i.imgur.com/zgiKvED.png)
