@@ -60,7 +60,7 @@ Register Screen
 
 Search Screen
 
-<img src="https://i.imgur.com/ZbuhgeO.jpg" width="250">
+<img src="https://imgur.com/piBfzj3.jpg" width="250">
 
 
 **iOS Screenshots**
