@@ -60,10 +60,10 @@ Register Screen
 
 Search Screen
 
-<img src="https://i.imgur.com/ZbuhgeO.jpg" width="250"></br></br></br>
+<img src="https://i.imgur.com/ZbuhgeO.jpg" width="250">
 
 
-**iOS Screenshots**
+</br></br></br>**iOS Screenshots**
 
 Login
 
