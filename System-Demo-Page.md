@@ -48,7 +48,7 @@ The pinned recipe page will show the recipes that the user saved to look at in a
 
 **Android Screenshots**
 
-LogIn Screen
+Login Screen
 
 <img src="https://i.imgur.com/TJB4dov.jpg" width="250">
 
@@ -64,5 +64,8 @@ Search Screen
 
 
 **iOS Screenshots**
+
+Login
+<img src="https://i.imgur.com/WX6RK4i.png" width="250">
 
 
