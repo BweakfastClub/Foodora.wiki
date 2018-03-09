@@ -72,3 +72,8 @@ Login
 Register
 
 <img src="https://i.imgur.com/hbQttpl.png" width="250">
+
+<img src="https://imgur.com/qTPfyZJ.png" width="250">
+<img src="https://imgur.com/72x4P8Y.png" width="250">
+<img src="https://imgur.com/noifGIx.png" width="250">
+<img src="https://imgur.com/He4VQJ6.png" width="250">
