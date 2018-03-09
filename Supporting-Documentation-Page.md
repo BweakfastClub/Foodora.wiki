@@ -66,10 +66,16 @@ With scraping, it will use a bunch of threads all inside a thread pool (so as to
 
 Example using the example data:
 
-<img src="https://i.imgur.com/zgiKvED.png"> <br/><br/><br/>
-<img src="https://i.imgur.com/ur0nbBA.png"> <br/><br/><br/>
-<img src="https://imgur.com/2NIOl8F.png"><br/>
+This table includes the unique id of each recipe as well as a list of ingredient ids used for the recipe:<br/><br/>
+<img src="https://i.imgur.com/ur0nbBA.png"> <br/><br/>
 
+Due to the categorical nature of ingredients we need to reformat the data into a matrix of (number of recipe) x (number of total ingredients). This matrix describes the presence of ingredients in each recipe (1.0 = present; 0.0 = absent):<br/><br/>
+<img src="https://i.imgur.com/zgiKvED.png"> <br/><br/>
+
+k nearest neighbour algorithm. This picture shows that given each recipe, there is a corresponding list of most similar recipes given the ingredients contained in the recipes:<br/><br/>
+<img src="https://imgur.com/2NIOl8F.png"><br/><br/>
+
+Example of three similar recipes:<br/>
 [5838, 4147, 4397, 4342, 4664, 3640, 4582, 2496, 1526, 18681, 16394, 20245, 16421, 16406, 4409, 17660, 16243, 16317, 16421, 16234, 16238] <br/>
 id: 23600 <br/>
 index: 1
