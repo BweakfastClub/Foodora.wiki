@@ -39,9 +39,6 @@
 
 ***
 
-
-*_Test Data and Critical Scenarios_*
-
 **Test Data**
 
 The following is an example of the data that we will be using to test and verify the system throughout the project lifecycle.
@@ -51,6 +48,9 @@ The following is an example of the data that we will be using to test and verify
    name: "user",
    password: "1234"
 }</code></pre>
+
+
+***
 
 **Critical Scenarios**
 
@@ -71,8 +71,19 @@ Actors it is relevant to:
 Preconditions: The user must have the application open.
 Restrictions: The user must be connected to the internet.
 
-Define clearly the "normal" flow of interactions with the system:
+Normal flow of interactions with the system:
+Sign In if user has an account:
+# The user fills in username field with their credentials
+# The user fills in password field with their password
+# The user  clicks the _Log In_ button
+# The system checks if the credentials are correct
+# The user will get signed into their account if the credentials are correct
+# The system will give an error message on Sign In page if the credentials are incorrect
+
 Search:
+# The user navigates to the search tab
+# The user types in the search bar and clicks _Search_ button
+# The system returns and displays results from the database that matches the user's search
 
 Variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
 * No search results when user is trying to search: There will be a doodle informing the user that there were no such results for what they are searching.
@@ -80,6 +91,13 @@ Variations on this normal flow that are possible, and in particular what "except
 
 Illustrate the normal flow (and variations) with an example using the sample data from one or more of your critical scenarios. (If the illustration will be shown in your user interface mockups, simply reference which screen shot should be looked at)
 
+Example data:
+
+
+User interfaces that the sample data will b used in for this critical scenario:
+
+
+***
 
 </br>Critical Scenario 2: Meal Planning
 
@@ -96,13 +114,26 @@ Restrictions: The user cannot use this feature without an account and the user m
 
 Define clearly the "normal" flow of interactions with the system:
 Sign In:
+# The user fills in username field with their credentials
+# The user fills in password field with their password
+# The user  clicks the _Log In_ button
+# The system checks if the credentials are correct
+# The user will get signed into their account if the credentials are correct
+# The system will give an error message on Sign In page if the credentials are incorrect
+
 Change Account Settings:
-Recommend:
+# The user navigates to the profile tab
+# The user navigates to the preferences page
+# The user changes the fields they desire to change (dietary restrictions, weight, height, physical activity level, weight goal, meals/day, macros, etc.)
+# The user clicks the _Save_ button
+# The system saves the changes and displays a verification message
+
 Meal Planning:
+# The user will input the amount of calories they want to intake daily (or a number is preset based on their weight goals provided in account preferences)
+# The user will input the amount of meals they would like to make per day (x)
+# The system recommends x amount of meals that the user can choose from, all within the caloric intake amount
 
-Identify the variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
-* The user puts in daily caloric intake that are too restrictive, we will not be able to recommend any meals
-* Dietary are too restrictive
-
-Illustrate the normal flow (and variations) with an example using the sample data from one or more of your critical scenarios. (If the illustration will be shown in your user interface mockups, simply reference which screen shot should be looked at)
+Variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
+* The user puts in daily caloric intake that is too restrictive where the system will not be able to recommend any meals: There will be a message informing user that they must change the caloric intake amount.
+* Dietary restrictions are too restrictive: When recommending recipes or when the user selects a recipe, a warning that an ingredient in their restrictions list is in the listed ingredients.
 
