@@ -22,7 +22,7 @@
 ***
 
 
-*_Testable Definitions_*
+*Testable Definitions*
 
 | *REQUIREMENT ID* | *TESTABLE DEFINITION* |
 | F1 | This requirement will be tested using integration and UI testing |
@@ -54,25 +54,23 @@ The following is an example of the data that we will be using to test and verify
 
 **Critical Scenarios**
 
-Critical Scenario 1: Searching
+**Critical Scenario 1: Searching**
 
-The searching requirement is one of the critical scenarios in our system. 
-
-Requirements that are addressed by it:
+**Requirements that are addressed by Searching:**
 # The system shall allow users without an account to search for recipes
 # The system shall allow users with an account to store preferences for their accounts
 # The system  shall allow users to search for recipes with custom filtering
 # The system shall allow users with accounts to pin their favourite recipes
 
-Actors it is relevant to:
+**Actors it is relevant to Searching:**
 * User with an account
 * User without an account
 
-Preconditions: The user must have the application open.
-Restrictions: The user must be connected to the internet.
+**Preconditions:** The user must have the application open.
+**Restrictions:** The user must be connected to the internet.
 
-Normal flow of interactions with the system:
-Sign In if user has an account:
+**Normal flow of interactions with the system:**
+_Sign In if user has an account:_
 # The user fills in username field with their credentials
 # The user fills in password field with their password
 # The user  clicks the _Log In_ button
@@ -80,15 +78,15 @@ Sign In if user has an account:
 # The user will get signed into their account if the credentials are correct
 # The system will give an error message on Sign In page if the credentials are incorrect
 
-Search:
+_Search:_
 # The user navigates to the search tab
 # The user types in the search bar and clicks _Search_ button
 # The system returns and displays results from the database that matches the user's search
 
-Variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
+**Exceptions that must be handled:**
 * No search results when user is trying to search: There will be a doodle informing the user that there were no such results for what they are searching.
 
-Example data:
+**Example data:**
 <pre><code>[
    {
       "id":152211,
@@ -136,21 +134,21 @@ When searching for a recipe, based on what the user searches for, the above exce
 
 ***
 
-</br>Critical Scenario 2: Meal Planning
+</br>**Critical Scenario 2: Meal Planning**
 
-Requirements that are addressed by it:
+**Requirements that are addressed by Meal Planning:**
 # The system shall allow users to create accounts
 # The system shall allow users with an account to store preferences for their accounts
 # The system shall allow users with accounts to rate recipes
 
-Actors it is relevant to:
+**Actors it is relevant to Meal Planning:**
 * User with an account
 
-Preconditions: The user must have an account in the system
-Restrictions: The user cannot use this feature without an account and the user must be connected to the internet
+**Preconditions:** The user must have an account in the system
+**Restrictions:** The user cannot use this feature without an account and the user must be connected to the internet
 
-Define clearly the "normal" flow of interactions with the system:
-Sign In:
+**Normal flow of interactions with the system:**
+_Sign In:_
 # The user fills in username field with their credentials
 # The user fills in password field with their password
 # The user  clicks the _Log In_ button
@@ -158,19 +156,19 @@ Sign In:
 # The user will get signed into their account if the credentials are correct
 # The system will give an error message on Sign In page if the credentials are incorrect
 
-Change Account Settings:
+_Change Account Settings:_
 # The user navigates to the profile tab
 # The user navigates to the preferences page
 # The user changes the fields they desire to change (dietary restrictions, weight, height, physical activity level, weight goal, meals/day, macros, etc.)
 # The user clicks the _Save_ button
 # The system saves the changes and displays a verification message
 
-Meal Planning:
+_Meal Planning:_
 # The user will input the amount of calories they want to intake daily (or a number is preset based on their weight goals provided in account preferences)
 # The user will input the amount of meals they would like to make per day (x)
 # The system recommends x amount of meals that the user can choose from, all within the caloric intake amount
 
-Variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
+**Exceptions that must be handled:**
 * The user puts in daily caloric intake that is too restrictive where the system will not be able to recommend any meals: There will be a message informing user that they must change the caloric intake amount.
 * Dietary restrictions are too restrictive: When recommending recipes or when the user selects a recipe, a warning that an ingredient in their restrictions list is in the listed ingredients.
 
