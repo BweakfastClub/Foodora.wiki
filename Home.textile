@@ -23,8 +23,3 @@ The system we plan on creating is a recipe recommender. This system will provide
 *Our Client:*
 
 Our client for our capstone is Peng Liu. Peng is an alumnus from uOttawa who graduated from Software Engineering. He heard about our capstone starting this semester and approached us with an idea that he wanted us to create. Peng is interested in learning how to cook, as well as keeping track of his health choices through the meals he chooses to make every day which is why he is interested in this project. Along with this, Peng noticed that on the market, their many applications where you can search up the nutritional facts of food, however, not many applications where you can enter your nutritional goals and it will give you set meals that fit within those goals well. Peng thinks this application would be useful to him as well as many other users in society for both those who do have an interest in health and fitness and those who do not. He is driven to give us requirements that will make this application successful on the market. 
-
-*Algorithms:*
-We will be using information retrieval and ranking algorithms to support searching for recipes. Our algorithms will be able to support wildcard queries and rank the results based on the user's query. 
-
-We will be performing data analytics to find recipes based on user's requirements. It will find recipes that meet user's weight and calorie intake goals and present it to them.
