@@ -18,7 +18,7 @@ This application will be a native application that will be created Android and i
 *Critical Scenarios Interaction Diagrams* 
 _Searching_
 
-
+<img src="https://imgur.com/UokgCUz.jpg" width="400">
 
 _Meal PLanning_
 
