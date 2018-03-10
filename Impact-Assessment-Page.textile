@@ -6,9 +6,8 @@ PIPEDA
 
 *Standards* – What technical standards are relevant to the software system you will build?  These could be government standards, industry standards, or even just conventions that are followed in the market for your system.  Be sure to clearly identify what type of standard you are talking about and who is the relevant authority for the standard.
 
-_Conventional Standards:_
-We will be creating a mobile application that will be compatible with both Android OS and iOS. The function of the system will be consistent on both operating systems. The application will be efficient and easy for the user to use.
-
+_Industry Standards:_
+We are using the MVC(Model View Control) with a REST interface for the back-end and an iOS and an android app that interfaces the common back-end.
 
 ***
 
