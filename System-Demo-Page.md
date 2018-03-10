@@ -39,6 +39,7 @@ The recipe results page will show all details about the recipe that the user cho
 
 _Meal Plan Page_
 
+The meal plan page will recommend meals to the user based on their preferences (dietary restrictions, weight, height, physical activity level, weight goal, meals/day, macros, etc.).
 
 _Pinned Page_
 
