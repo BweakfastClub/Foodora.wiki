@@ -11,3 +11,14 @@ This application will be a native application that will be created Android and i
 *Deployment Diagram* 
 
 !https://i.imgur.com/u5zzcf1.jpg(Deployment diagram)!
+
+
+***
+
+*Critical Scenarios Interaction Diagrams* 
+_Searching_
+
+
+
+_Meal PLanning_
+
