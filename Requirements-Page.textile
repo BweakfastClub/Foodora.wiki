@@ -88,14 +88,51 @@ Search:
 Variations on this normal flow that are possible, and in particular what "exceptions" must be handled:
 * No search results when user is trying to search: There will be a doodle informing the user that there were no such results for what they are searching.
 
-
-Illustrate the normal flow (and variations) with an example using the sample data from one or more of your critical scenarios. (If the illustration will be shown in your user interface mockups, simply reference which screen shot should be looked at)
-
 Example data:
+<pre><code>[
+   {
+      "id":152211,
+      "ingredients":[
+         {
+            "ingredientID":4544,
+            "displayValue":"1 spaghetti squash, halved lengthwise and seeded",
+            "grams":700.0,
+            "displayType":"Normal"
+         },
+         {
+            "ingredientID":3814,
+            "displayValue":"1/4 cup toasted pine nuts",
+            "grams":34.0,
+            "displayType":"Normal"
+         }...
+      ],
+      "title":"Spaghetti Squash with Pine Nuts, Sage, and Romano",
+      "nutrition":{
+         "calories":{
+            "name":"Calories",
+            "amount":150.2581,
+            "unit":"kcal",
+            "displayValue":"150",
+            "percentDailyValue":"8",
+            "hasCompleteData":true
+         },
+         "fat":{...},
+         "cholesterol":{...},
+         "sodium":{...},
+         "carbohydrates":{...},
+         "protein":{...},
+         "folate":{...},
+         "magnesium":{...}...
+      },
+      "servings":4,
+      "prepMinutes":10,
+      "cookMinutes":50,
+      "readyMinutes":0
+   } ...
+]
+</code></pre>
 
-
-User interfaces that the sample data will b used in for this critical scenario:
-
+When searching for a recipe, based on what the user searches for, the above excerpt is the data that will be parsed to return the most accurate results for what the user is searching for.
 
 ***
 
