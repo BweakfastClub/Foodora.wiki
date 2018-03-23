@@ -23,19 +23,7 @@
 
 
 *Testable Definitions*
-
-| *REQUIREMENT ID* | *TESTABLE DEFINITION* |
-| F1 | This requirement will be tested using integration and UI testing |
-| F2 | This requirement will be tested using integration and UI testing |
-| F3 | This requirement will be tested using integration and UI testing |
-| F4 | This requirement will be tested using integration and UI testing |
-| F5 | This requirement will be tested using integration and UI testing |
-| F6 | This requirement will be tested using integration and UI testing |
-| F7 | This requirement will be tested using integration and UI testing |
-| NF1 | This requirement will be tested using integration and unit testing |
-| NF2 | This requirement will be tested using integration and unit testing |
-| NF3 | This requirement will be tested using performance and unit testing |
-
+The requirements will be tested using integration, UI, unit and performance testing. We will be using Mocha and Chai for unit and integration testing as well as 
 
 ***
 
