@@ -61,16 +61,22 @@ Register Screen
 
 Search Screen
 
-<img src="https://imgur.com/piBfzj3.jpg" width="250">
+<img src="https://i.imgur.com/kxYa8eY.png" width="250">
+
+
+Browse Screen
+
+<img src="https://i.imgur.com/VoTIMtB.jpg" width="250">
+<img src="https://i.imgur.com/JnQ9dJI.jpg" width="250">
 
 
 **iOS Screenshots**
 
-Login
+Login Screen
 
 <img src="https://i.imgur.com/WX6RK4i.png" width="250">
 
-Register
+Register Screen
 
 <img src="https://i.imgur.com/hbQttpl.png" width="250">
 
