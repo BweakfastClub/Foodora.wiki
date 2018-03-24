@@ -18,7 +18,7 @@ For deployment and dependency management, we will be using Docker and NPM (Node 
 # Clone the repo
 # Type npm Install in the root of the directory
 # ("Install Docker":https://www.docker.com/get-docker)
-# SetUp Docker with Cassandra
-# Use "docker pull cassandra" command
-# Start Cassandra with the appropriate ports and use "docker run --name cass-db -p 127.0.0.1:9042:9042 -p 127.0.0.1:9160:9160 -d cassandra" command
+# SetUp Docker with Mongo
+# Use "docker pull mongo" command
+# Start Mongo with the appropriate ports and use "docker run --name mongodb -p 127.0.0.1:27017:27017 -d mongo" command
 # After all dependencies are installed, type node index.js
