@@ -15,7 +15,7 @@
 
 | *REQUIREMENT ID* | *REQUIREMENT DEFINITION* | *DESIGN ANALYSIS* |
 | NF1 | The system shall store user account information in encrypted form | We will be using b-crypt as well as salting |
-| NF2 | The system shall log user queries | We will be using ELK (Elastic Search, Logstash, Kibana) |
+| NF2 | The system shall log user queries | We will be using ELK (Elasticsearch, Logstash, Kibana) |
 | NF3 | The system shall have a 99.9% loading time with partial functionality of under 0.5 seconds with load of 100 users | Keep API end points functionally modular and query caching on the front end side  |
 
 
