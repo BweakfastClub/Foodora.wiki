@@ -24,6 +24,7 @@ This screen will require the user to enter fields needed to create an account. T
 
 
 _Register Screen --> Search Screen_
+
 _Sign In Screen --> Search Screen_
 
 The search screen will allow the user to search for a recipe by using text, filter by calories, filter macro nutrients, etc. On this screen, there will also be a list of recommended recipes.
