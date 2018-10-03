@@ -6,10 +6,14 @@ For deployment and dependency management, we will be using Docker and NPM (Node 
 
 *Dependencies:*
 * bcrypt for salting and hashing password
-* cassandra driver for connecting nodejs to cassandra
+* mongo driver for connecting nodejs to mongo
 * express for routing
 * json web tokens for managing session, authentication, and authorization
 * eslint for managing code consistency
+* Mocha and Chai for testing
+* spawn processes for calling the machine learning python scripts
+* sci-kit learn, numpy, pandas for data processing and machine learning
+
 
 ***
 
