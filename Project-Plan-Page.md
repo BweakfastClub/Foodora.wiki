@@ -1,8 +1,15 @@
 The purpose of this page is to identify the main deliverables at each milestone in terms of system features, development environment, and documentation.
 
 ***
+**Project Tracker**
 
-_*Milestone 1: Feb 9th*_
+To track our issues and progress in each sprint, we use Trello.
+
+Links for Trello:
+
+***
+
+**Milestone 1: Feb 9th**
 
 *Student Responsible: MinhThao Dang*
 *System Feature:*
@@ -18,7 +25,7 @@ _*Milestone 1: Feb 9th*_
 
 ***
 
-_*Milestone 2: March 9th*_
+**Milestone 2: March 9th**
 
 *Student Responsible: MinhThao Dang*
 *System Feature:*
@@ -40,7 +47,7 @@ _*Milestone 2: March 9th*_
 
 ***
 
-_*Milestone 3: April 6th*_
+**Milestone 3: April 6th**
 
 *Student Responsible: MinhThao Dang*
 *System Feature:*
@@ -58,7 +65,7 @@ _*Milestone 3: April 6th*_
 
 ***
 
-_*Milestone 4: October 13th*_
+**Milestone 4: October 13th**
 
 *Student Responsible: MinhThao Dang*
 *System Feature:*
@@ -73,7 +80,7 @@ _*Milestone 4: October 13th*_
 
 ***
 
-_*Milestone 5: November 17th*_
+**Milestone 5: November 17th**
 
 *Student Responsible: MinhThao Dang*
 *System Feature:*
@@ -88,7 +95,7 @@ No features should be added after this point. Testing and documentation is the m
 
 ***
 
-_*Milestone 6: December 8th*_
+**Milestone 6: December 8th**
 PRODUCT COMPLETE.
 
 ***
