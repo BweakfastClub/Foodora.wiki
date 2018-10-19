@@ -1,12 +1,11 @@
-*Critical Scenarios Interaction Diagrams* 
-_Searching_
+## Critical Scenarios Interaction Diagrams
 
-![Interaction Diagram for Searching](https://i.imgur.com/BXTUNbZ.jpg =250x250)
+**Searching**
 
-<img src="https://i.imgur.com/BXTUNbZ.jpg" width="500">
+![Interaction Diagram for Searching](https://i.imgur.com/BXTUNbZ.jpg)
 
-</br>
-_Meal Planning_
+**Meal Planning**
 
-<img src="https://i.imgur.com/tCHcxQr.png" width="700">
+![Interaction Diagram for Meal Planning](https://i.imgur.com/tCHcxQr.png)
+
 
