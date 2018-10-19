@@ -142,7 +142,3 @@ Get Recommended Recipes Based on RecipeID
         ]
     }
 
-****
-
-### **Class Diagram** 
-
