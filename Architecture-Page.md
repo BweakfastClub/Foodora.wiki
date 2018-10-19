@@ -1,6 +1,6 @@
 The purpose of the Architecture Page is to define the processes and components of the system and how they will all connect.
  
-# **Foodora Architecture**
+### **Foodora Architecture**
 
 We are using Docker and NPM (Node Package Manager) for dependency  management. On the database front, we will be using Mon 3.4. 
 
@@ -8,7 +8,7 @@ This application will be a native application that will be created Android and i
 
 ****
 
-# **API Documentation** 
+### **API Documentation** 
 
 Get Recommended Recipes Based on RecipeID	
 * HTTP Method: Get
