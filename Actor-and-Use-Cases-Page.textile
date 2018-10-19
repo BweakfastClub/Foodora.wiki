@@ -11,7 +11,7 @@ _*Use Cases*_:
 * *Search*: Users with and without an account can search for recipes.
 * *Change Account Settings*: User with account will be able to change any account settings here. This includes their email, name, username, password and personal information such as dietary restrictions, calorie count, macro count, weight goal, and current weight.
 * *Recommend*: Users with an account will get recommended recipes based on dietary restrictions, previous searches, pinned recipes, and ratings and reviews of other recipes.
-* *Meal Planning*: Users with an account can plan their daily meals based on their fitness goals set in their account settings and the system will recommend them meals based on the information given by the user.
+* *Meal Planning*: Users with an account can plan their daily meals based on their fitness goals set in their account settings. They will be able to add meals for every major meal of the day (breakfast, lunch and dinner). These meals will be shown on the Home Page and the Profile Page.
 * *Add Recipes*: Users with an account can add their own recipes.
 * *Sign Out*: Users signed into their account can sign out.
 
