@@ -1,6 +1,6 @@
-Welcome to the Foodora wiki!
+Welcome to the BrainFood wiki!
 
-Project name idea: Foodora
+Project name idea: BrainFood
 Team name: Bwekfast Club
 Github Repository link: https://github.com/BwekfastClub
 
