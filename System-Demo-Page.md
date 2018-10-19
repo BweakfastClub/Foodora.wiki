@@ -1,6 +1,6 @@
 ## Pages
-# Sign in Page
-# Register Page
+1. Sign in Page
+1. Register Page
 # Home Page
 # Profile Page
 # Search Page
