@@ -40,5 +40,5 @@ Users Controller->Application: Return Recommendations
 ## Key Mechanisms
 
 
-
+![](https://imgur.com/YFKUgqH.png)
 
