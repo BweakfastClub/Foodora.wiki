@@ -87,3 +87,6 @@
 - [ ] "Remove from meal plan" button changes to "Add to meal plan" button on tap
 ### Meal plan screen
 - [ ] opens recipe screen when taps a recipe on meal plan screen 
+### User profile screen
+- [ ] shows correct user information 
+- [ ] tap edit button takes to setup screen 1
