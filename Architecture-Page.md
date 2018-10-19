@@ -6,6 +6,7 @@ We are using Docker and NPM (Node Package Manager) for dependency  management. O
 
 This application will be a native application that will be created Android and iOS.
 
+[Code Structure](https://i.imgur.com/eSfQ6Tq.png)
 ****
 
 ### **API Documentation** 
