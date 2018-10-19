@@ -1,7 +1,7 @@
 *Critical Scenarios Interaction Diagrams* 
 _Searching_
 
-![Interaction Diagram for Seraching](https://i.imgur.com/BXTUNbZ.jpg width="500")
+![Interaction Diagram for Searching](https://i.imgur.com/BXTUNbZ.jpg | width=500)
 
 <img src="https://i.imgur.com/BXTUNbZ.jpg" width="500">
 
