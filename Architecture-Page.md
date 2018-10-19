@@ -23,7 +23,7 @@ Get Recommended Recipes Based on RecipeID
           ]
     }
     ```
-Login
+**Login**
 * HTTP Method: POST
 * URL: /users/login
 * Body: 
@@ -39,7 +39,7 @@ Login
          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt5bG9Aa3lsby5jb20iLCJuYW1lIjpudWxsLCJpYXQiOjE1Mzk5NjI0ODB9.QdgsjfFszOzFOl62FuXZu6rb1WAuGBQZm0mhLTG5-Yk"
     }
     ```
-Add Recipe To Meal Plan
+**Add Recipe To Meal Plan**
 * HTTP Method: POST
 * URL: /users/meal_plan
 * Body: 
@@ -55,7 +55,7 @@ Add Recipe To Meal Plan
         "Content-Type": "application/json"
     }
     ```
-Get User Info
+**Get User Info**
 * HTTP Method: GET
 * URL: /users/user_info
 * Response: 
@@ -83,7 +83,7 @@ Get User Info
         "Content-Type": "application/json"
     }
     ```
-Search
+**Search**
 * HTTP Method: POST
 * URL: /recipes/search
 * Headers:
