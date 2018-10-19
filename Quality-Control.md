@@ -14,13 +14,13 @@
 \- recommended recipe exist  
 \- recommended recipe does not exist
 ### Users
-#### /post (Create User)
+#### post (Create User)
 \+ requires name  
 \+ requires password  
 \+ requires email  
 \+ fails for already registered user  
 \+ creates user successfully
-#### /delete
+#### delete
 \+ requires email   
 \+ requires password  
 \+ delete user successfully
