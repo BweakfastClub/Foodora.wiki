@@ -50,4 +50,4 @@ The pinned recipe page will show the recipes that the user saved to look at in a
 
 **Storyboard Diagram**
 
-!(https://i.imgur.com/QVgQFr1.jpg)!
+!https://i.imgur.com/QVgQFr1.jpg(Storyboard)!
