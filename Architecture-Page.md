@@ -6,7 +6,23 @@ We are using Docker and NPM (Node Package Manager) for dependency  management. O
 
 This application will be a native application that will be created Android and iOS.
 
-[Code Structure](https://i.imgur.com/eSfQ6Tq.png)
+
+
+
+### **Code Structure**
+![Code Structure](https://i.imgur.com/eSfQ6Tq.png)
+
+There are 4 main sourcefile directories in this project:
+* Routes
+  * Route files defines the http interface of the backend, specifying what endpoints are available with the url and the http methods associated to each endpoint.
+* Controllers
+  * Controller files define the application logic of the backend. Functions in the controller files processes the input, applies application logic and retrieves information from the Model when necessary. It also generates approrpriate HTTP Responses to the requester.
+* Service
+  * Service files contains application logic functions that are shared - authorization for example is specified in an auth service.
+* Model
+  * Model files contains database access logic. It contains database queries to allow the controller and service layer to talk to the database.
+
+
 ****
 
 ### **API Documentation** 
