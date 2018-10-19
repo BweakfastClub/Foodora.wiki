@@ -47,24 +47,27 @@
 \- shows error when age is a number  
 \- shows error when age is letters or fraction   
 \- shows error when both vegan and vegeterian  
-\- opens setup screen 2 when age and allergies are right
+\- opens setup screen 2 when tap forward button
 ### Setup screen 2
 \- checkmark is disabled when 3 recipes are not selected  
 \- enable checkmark when 3 recipes are selected  
-\- opens home screen
+\- opens home screen when tap forward button  
+\- opens setup screen 1 when tap backward button
 ### Login Screen
 \- shows error when email is blank  
 \- shows error when password is blank  
 \- shows error when email in invalid  
 \- shows error when password is invalid  
-\- opens home screen
+\- opens home screen when taps login button  
+\- opens register screen when taps register button
 ### Register Screen
 \- shows error when name is blank  
 \- shows error when email is blank  
 \- shows error when password is blank  
 \- shows error when email in invalid  
 \- shows error when password is invalid  
-\- opens setup screen 1
+\- opens login screen when taps login button  
+\- opens home screen when taps sign up button
 ### Search Screen
 \- Shows “You haven’t searched for anything” screen when the search field is empty  
 \- Shows “There are no results available” screen when the search field has a query but no results exist
