@@ -57,14 +57,16 @@
 \- shows error when password is blank  
 \- shows error when email in invalid  
 \- shows error when password is invalid  
-\- opens home screen
+\- successful login opens home screen  
+\- tapping sign up opens register screen
 ### Register Screen
 \- shows error when name is blank  
 \- shows error when email is blank  
 \- shows error when password is blank  
 \- shows error when email in invalid  
 \- shows error when password is invalid  
-\- opens setup screen 1
+\- opens setup screen 1  
+\- tapping login opens login screen
 ### Search Screen
 \- Shows “You haven’t searched for anything” screen when the search field is empty  
 \- Shows “There are no results available” screen when the search field has a query but no results exist
