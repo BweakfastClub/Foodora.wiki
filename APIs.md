@@ -27,26 +27,27 @@ Login
          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt5bG9Aa3lsby5jb20iLCJuYW1lIjpudWxsLCJpYXQiOjE1Mzk5NjI0ODB9.QdgsjfFszOzFOl62FuXZu6rb1WAuGBQZm0mhLTG5-Yk"
     }
     ```
-Likes Recipe
+Add Recipe To Meal Plan
 * HTTP Method: POST
-* URL: /users/likes_recipe
+* URL: /users/meal_plan
 * Body: 
     ```
     {
-        "recipeId": "123454"
+        "recipeIds": [ "123454", "234398" ]
     }
     ```
 * Headers:
     ```
     {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt5bG9Aa3lsby5jb20iLCJuYW1lIjpudWxsLCJpYXQiOjE1Mzk5NjI0ODB9.QdgsjfFszOzFOl62FuXZu6rb1WAuGBQZm0mhLTG5-Yk"
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt5bG9Aa3lsby5jb20iLCJuYW1lIjpudWxsLCJpYXQiOjE1Mzk5NjI0ODB9.QdgsjfFszOzFOl62FuXZu6rb1WAuGBQZm0mhLTG5-Yk",
         "Content-Type": "application/json"
     }
+    ```
 Get User Info
 * HTTP Method: GET
 * URL: /users/user_info
 * Response: 
-```
+    ```
     {
         "email": "example@email.com",
         "name": "person",
@@ -62,4 +63,52 @@ Get User Info
             "123492"
         ]
     }
-```
+    ```
+* Headers:
+    ```
+    {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt5bG9Aa3lsby5jb20iLCJuYW1lIjpudWxsLCJpYXQiOjE1Mzk5NjI0ODB9.QdgsjfFszOzFOl62FuXZu6rb1WAuGBQZm0mhLTG5-Yk",
+        "Content-Type": "application/json"
+    }
+    ```
+Search
+* HTTP Method: POST
+* URL: /recipes/search
+* Headers:
+    ```
+    {
+        "Content-Type": "application/json"
+    }
+    ```
+* Body:
+    ```
+    {
+        query: {
+            $text: {
+                  $search: "pork"
+            },
+            'nutrition.calories.amount': {
+                  $lt: 500
+            }
+        }
+    }
+    ```
+* Response:
+    ```
+    {
+        body: [
+        {
+            "_id": "5bca3aeea0bf2f43305617e9",
+            "title": "Filipino Lumpia",
+            "nutrition": {...},
+            "ingredients": [...],
+            "servings": 15,
+            "prepMinutes": 45,
+            "cookMinutes": 25,
+            "readyMinutes": -1,
+            "imageUrl": "https://images.media-allrecipes.com/userphotos/397715.jpg",
+            "id": 35151
+        },
+        ...
+        ]
+    }
