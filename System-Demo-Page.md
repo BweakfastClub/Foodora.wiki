@@ -48,42 +48,6 @@ The pinned recipe page will show the recipes that the user saved to look at in a
 
 ***
 
-**Android Screenshots**
+**Storyboard Diagram**
 
-Login Screen
-
-<img src="https://i.imgur.com/TJB4dov.jpg" width="250">
-
-
-Register Screen
-
-<img src="https://i.imgur.com/eZkoReC.jpg" width="250">
-
-
-Search Screen
-
-<img src="https://i.imgur.com/kxYa8eY.png" width="250">
-
-
-Browse Screen
-
-<img src="https://i.imgur.com/VoTIMtB.jpg" width="250">
-<img src="https://i.imgur.com/JnQ9dJI.jpg" width="250">
-
-
-**iOS Screenshots**
-
-Login Screen
-
-<img src="https://i.imgur.com/WX6RK4i.png" width="250">
-
-Register Screen
-
-<img src="https://i.imgur.com/hbQttpl.png" width="250">
-
-App Skeleton
-
-<img src="https://imgur.com/qTPfyZJ.png" width="250">
-<img src="https://imgur.com/72x4P8Y.png" width="250">
-<img src="https://imgur.com/noifGIx.png" width="250">
-<img src="https://imgur.com/He4VQJ6.png" width="250">
+![]([Imgur](https://i.imgur.com/QVgQFr1.jpg))
