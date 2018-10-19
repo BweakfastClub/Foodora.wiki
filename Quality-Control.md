@@ -3,68 +3,67 @@
 ### Recipes
 \- get all recipes
 #### search 
-\+ for keyword  
-\+ for caloric value  
-\+ for keyword and caloric value  
-\+ for empty value
+\+ sends recipes for keyword  
+\+ sends recipes for caloric value  
+\+ sends recipes for keyword and caloric value  
+\- sends result for empty value
 #### id/:recipeID
-\+ recipe is found   
-\- recipe is not found
+\+ sends recipe when recipe is found   
+\- sends 404 response when recipe is not found
 #### recommend/:recipeID
-\- recommended recipe exist  
-\- recommended recipe does not exist
+\- sends 200 response when recommended recipe exist  
+\- sends 404 response when recommended recipe does not exist
 ### Users
 #### post (Create User)
-\+ requires name  
-\+ requires password  
-\+ requires email  
-\+ fails for already registered user  
-\+ creates user successfully
+\+ sends 400 response when name is not provided  
+\+ sends 400 response when password is not provided    
+\+ sends 400 response when email is not provided   
+\+ sends 409 response for already registered user  
+\+ sends 200 response when creates user successfully
 #### delete
-\+ requires email   
-\+ requires password  
-\+ delete user successfully
+\+ sends 400 response when password is not provided    
+\+ sends 400 response when email is not provided  
+\+ sends 200 response when deletes user successfully
 #### login
-\+ successful after creating new user  
-\+ fails with incorrect password  
-\+ fails with unregestered user  
-\- successful for existing user
+\+ sends 200 response for logging after creating new user  
+\+ sends 401 response with incorrect password  
+\+ sends 401 response with unregestered user  
+\- sends 200 response for existing user
 #### likes_recipe
-\+ recipe exist  
-\+ when not logged in  
-\+ recipe doesn't exist
+\+ sends 200 response when recipe exist  
+\+ sends error response when not logged in  
+\+ sends 404 response when recipe doesn't exist
 #### unlikes_recipe
-\+ recipe exist  
-\+ when not logged in  
-\- recipe doesn't exist
+\+ sends 200 response when recipe exist  
+\+ sends error response when not logged in  
+\+ sends 404 response when recipe doesn't exist
 #### user_info
-\- user exists  
-\- user doesn't exist  
-\+ when not logged in
-
+\+ sends 200 response when user exist  
+\+ sends error response when not logged in  
+\+ sends 404 response when user doesn't exist
 # Front end
 ## UI testing
 ### Setup screen 1
-\- error when age is a number  
-\- error when age is letters or fraction   
-\- error when both vegan and vegeterian  
+\- shows error when age is a number  
+\- shows error when age is letters or fraction   
+\- shows error when both vegan and vegeterian  
 \- opens setup screen 2 when age and allergies are right
 ### Setup screen 2
-\- checkmark is disbaled when 3 recipes are not selected  
+\- checkmark is disabled when 3 recipes are not selected  
 \- enable checkmark when 3 recipes are selected  
 \- opens home screen
 ### Login Screen
-\- error when email is blank  
-\- error when password is blank  
-\- error when email in invalid  
-\- error when password is invalid  
+\- shows error when email is blank  
+\- shows error when password is blank  
+\- shows error when email in invalid  
+\- shows error when password is invalid  
 \- opens home screen
 ### Register Screen
-\- error when name is blank  
-\- error when email is blank  
-\- error when password is blank  
-\- error when email in invalid  
-\- error when password is invalid  
+\- shows error when name is blank  
+\- shows error when email is blank  
+\- shows error when password is blank  
+\- shows error when email in invalid  
+\- shows error when password is invalid  
 \- opens setup screen 1
 ### Search Screen
 \- Shows “You haven’t searched for anything” screen when the search field is empty  
