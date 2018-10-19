@@ -1,13 +1,13 @@
 ## Pages
 1. Sign in Page
 1. Register Page
-# Home Page
-# Profile Page
-# Search Page
-# Search Results Page
-# Recipe Details Page
-# Meal Plan Page
-# Pinned Recipes Page
+1. Home Page
+1. Profile Page
+1. Search Page
+1. Search Results Page
+1. Recipe Details Page
+1. Meal Plan Page
+1. Pinned Recipes Page
 
 ***
 
