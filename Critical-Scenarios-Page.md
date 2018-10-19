@@ -8,6 +8,7 @@
 
 ![Interaction Diagram for Meal Planning](https://i.imgur.com/tCHcxQr.png)
 
+****
 
 ## Key Mechanisms
 
