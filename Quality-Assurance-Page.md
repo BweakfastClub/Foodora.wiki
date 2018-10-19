@@ -72,3 +72,15 @@
 \- Shows “You haven’t searched for anything” screen when the search field is empty  
 \- Shows “There are no results available” screen when the search field has a query but no results exist
 \- Shows results when results to a query do exist
+### Navigation bar
+\- opens home screen when taps home button  
+\- opens search screen when taps search button
+\- opens meal plan screen when taps meal plan button
+### Home screen
+\- opens recipe screen when taps a recipe on home screen  
+\- opens user profile screen when taps user button
+### Recipe screen
+\- "Add to meal plan" button appears when recipe is not added in mealplan  
+\- "Remove from meal plan" button appears when recipe is added in mealplan  
+\- "Add to meal plan" button changes to "Remove from meal plan" button on tap  
+\- "Remove from meal plan" button changes to "Add to meal plan" button on tap
