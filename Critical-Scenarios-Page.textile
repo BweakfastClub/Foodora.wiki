@@ -1,1 +1,10 @@
-h
+*Critical Scenarios Interaction Diagrams* 
+_Searching_
+
+<img src="https://i.imgur.com/BXTUNbZ.jpg" width="500">
+
+</br>
+_Meal Planning_
+
+<img src="https://i.imgur.com/tCHcxQr.png" width="700">
+
