@@ -1,3 +1,8 @@
+| **Number of implemented test cases** | 28 |  
+| **Number of to be implemented test cases** | 65 |  
+| **Number of passing test cases** | 28 |  
+| **Number of failing test cases** | 0 |
+
 # Backend
 ## Integration tests
 ### Recipes
