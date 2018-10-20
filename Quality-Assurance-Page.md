@@ -37,11 +37,43 @@
 - [x] sends 200 response when recipe exist  
 - [x] sends error response when not logged in  
 - [x] sends 404 response when recipe doesn't exist
+#### add_allergies
+- [x] sends 200 response when allergy is added  
+- [x] sends error response when not logged in  
+#### remove_allergies
+- [x] sends 200 response when allergy is removed    
+- [x] sends error response when not logged in  
 #### user_info
 - [x] sends 200 response when user exist  
 - [x] sends error response when not logged in  
 - [x] sends 404 response when user doesn't exist
-# Front end
+## Unit tests
+### Recipe Controller
+- [ ] sends 404 response when recipeID is not provided for selecting recipe
+### User Controller
+- [ ] sends 404 response when name is not provided for registeration  
+- [ ] sends 404 response when email is not provided for registeration
+- [ ] sends 404 response when password is not provided for registeration  
+- [ ] sends 409 response when email that already exists is provided for registeration  
+- [ ] sends 404 response when email is not provided for deleting user  
+- [ ] sends 404 response when password is not provided for deleting user  
+- [ ] sends 404 response when email is not provided for logging in  
+- [ ] sends 404 response when password is not provided for logging in  
+### User Model
+- [ ] selectAllUsers get all users  
+- [ ] selectAllUsers gives error when client is invalid  
+- [ ] selectAllUsers gives error when connect is invalid  
+- [ ] deleteUser deletes user  
+- [ ] deleteUser gives error when email is invalid 
+- [ ] deleteUser gives error when client is invalid  
+- [ ] deleteUser gives error when connect is invalid  
+- [ ] storeUser stores user  
+- [ ] storeUser gives error when email is invalid 
+- [ ] storeUser gives error when name is invalid 
+- [ ] storeUser gives error when password is invalid 
+- [ ] storeUser gives error when client is invalid  
+- [ ] storeUser gives error when connect is invalid 
+# Frontend
 ## UI testing
 ### Setup screen 1
 - [ ] shows error when age is a number  
