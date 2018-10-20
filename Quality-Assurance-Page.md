@@ -1,12 +1,11 @@
-| Tests         |    Number     | 
-| ------------- |:-------------:| 
-| Number of implemented test case     | 28 |
-| Number of to be implemented test cases      | 65     | 
-| Number of passing test cases | 28      | 
-| Number of failing test cases | 0      |
-
 # Backend
 ## Integration tests
+| Tests         |    Number     | 
+| ------------- |:-------------:| 
+| Implemented test case     | 28 |
+| To be implemented test cases      | 6     | 
+| Passing test cases | 28      | 
+| Failing test cases | 0      |
 ### Recipes
 - [ ] get all recipes
 #### search 
@@ -55,6 +54,12 @@
 - [x] sends error response when not logged in  
 - [x] sends 404 response when user doesn't exist
 ## Unit tests
+| Tests         |    Number     | 
+| ------------- |:-------------:| 
+| Implemented test case     | 0 |
+| To be implemented test cases      | 22     | 
+| Passing test cases | 0      | 
+| Failing test cases | 0      |
 ### Recipe Controller
 - [ ] sends 404 response when recipeID is not provided for selecting recipe
 ### User Controller
