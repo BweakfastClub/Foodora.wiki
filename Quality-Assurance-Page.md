@@ -87,6 +87,12 @@
 - [ ] storeUser gives error when connect is invalid 
 # Frontend
 ## UI testing
+| Tests         |    Number     | 
+| ------------- |:-------------:| 
+| Implemented test case     | 0 |
+| To be implemented test cases      | 37    | 
+| Passing test cases | 0    | 
+| Failing test cases | 0      
 ### Setup screen 1
 - [ ] shows error when age is a number  
 - [ ] shows error when age is letters or fraction   
