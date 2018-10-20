@@ -7,7 +7,8 @@
 | Total To be implemented test cases      | 65     | 
 | Total Passing test cases | 28      | 
 | Total Failing test cases | 0      |
-| Total bug fixes | 4      |
+| Total bugs fixed | 4      |
+| Total bugs to be fixed | 0      |
 # Backend
 ## Integration tests
 | Tests         |    Number     | 
