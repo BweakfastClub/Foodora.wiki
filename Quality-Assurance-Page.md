@@ -1,7 +1,14 @@
 | **Number of implemented test cases** | 28 |  
 | **Number of to be implemented test cases** | 65 |  
-| **Number of passing test cases** | 28 |  
+| **Number of to be implemented test cases** | 28 |  
 | **Number of failing test cases** | 0 |
+
+| Tests         |    Number     | 
+| ------------- |:-------------:| 
+| Number of implemented test case     | 
+| Number of to be implemented test cases      | centered      | 
+| Number of to be implemented test cases | are neat      | 
+| Number of to be implemented test cases | are neat      |
 
 # Backend
 ## Integration tests
