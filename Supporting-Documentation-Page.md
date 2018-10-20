@@ -53,6 +53,22 @@ Example of recipe data stored in DB:
 
 ***
 
+**Example of User Data**
+```
+{
+    "_id" : ObjectId("5bca72879d869d4240c5207b"), 
+    "email" : "example@email.com", 
+    "hashedPassword" : "$2b$10$XvtM7r0A0Y7d2ldQAXBhhOKiZRpbJBwhTTXCiXgSv/hPsPVAKXGYa", 
+    "name" : "User Name", 
+    "foodAllergies" : [ "Peanuts", "Shrimp" ], 
+    "likedRecipes" : [ "1234354", "1234154" ] 
+    "mealPlan": [ "12345", "123459" ]
+}
+```
+
+***
+
+
 **Algorithms**
 
 As one of the functions of the recommender, we will be using k means clustering and perhaps k nearest neighbours to suggest other recipes of similar ingredients. We will take a master list of all ingredients, use them as dimensions and each recipe will have values of 1 or 0 on each of the column (contains or does not contain the ingredient).
