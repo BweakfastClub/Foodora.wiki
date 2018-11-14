@@ -126,6 +126,8 @@
 ### User Model
 - [ ] selectAllUsers get all users   
 - [ ] selectAllUsers gives error when collection is invalid  
+- [x] countLikedRecipes get counts of liked recipes
+- [x] countLikedRecipes gives error when collection is invalid  
 - [ ] deleteUser deletes user  
 - [ ] deleteUser gives error when email is invalid 
 - [ ] deleteUser gives error when collection is invalid  
