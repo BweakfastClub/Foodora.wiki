@@ -13,10 +13,8 @@
 ## Integration tests
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Implemented test case     | 28 |
-| To be implemented test cases      | 6     | 
-| Passing test cases | 28      | 
-| Failing test cases | 0      |
+| Implemented test case     | 51 |
+| To be implemented test cases      | 5     | 
 ### Recipes
 - [ ] get all recipes
 #### search 
@@ -26,10 +24,19 @@
 - [ ] sends result for empty value
 #### id/:recipeID
 - [x] sends recipe when recipe is found   
-- [ ] sends 404 response when recipe is not found
+- [x] get recipe by Id should return null for non existing recipe (42ms)
+- [x] the get recipes by Id should return null for non existing recipe for logged in user (152ms)
+- [x] the get recipes endpoint should return a list of all available recipes with user information when token is provi
 #### recommend/:recipeID
 - [ ] sends 200 response when recommended recipe exist  
 - [ ] sends 404 response when recommended recipe does not exist
+#### top_recipes
+- [x] gets 8 random recipes as suggestion if there are not 8 top liked recipes (58ms)
+- [x] gets the top 8 liked recipes (387ms)
+#### random
+- [x] gets 1 random recipes (73ms)
+- [x] gets 10 random recipes
+- [x] gets 50 random recipes
 ### Users
 #### post (Create User)
 - [x] sends 400 response when name is not provided  
@@ -64,19 +71,47 @@
 - [x] sends 200 response when user exist  
 - [x] sends error response when not logged in  
 - [x] sends 404 response when user doesn't exist
+- [x] changing user info must include correct password
+- [x] changes the user name successfully (268ms)
+- [x] changes the user password successfully (382ms)
+- [x] changes the user password and name successfully (411ms)
+- [x] leaves the username and password unchanged if not inclued in request
+#### liked_recipes
+- [x] likes a recipe successfully (80ms)
+- [x] only likes a recipe once (89ms)
+- [x] ignores liking invalid recipeIds (44ms)
+- [x] ignores liking an invalid recipeId while adding a valid recipeId (76ms)
+- [x] unlikes a recipe successfully (114ms)
+#### allergies
+- [x] add an allergy successfully (61ms)
+- [x] only add an allergy once (64ms)
+- [x] removes an allergy successfully (62ms)
+#### meal_plan
+- [x] adds recipes to the breakfast meal plan successfully (73ms)
+- [x] adds recipes to the lunch meal plan successfully (84ms)
+- [x] adds recipes to the dinner meal plan successfully (93ms)
+- [x] adds recipes to the multiple meals successfully (190ms)
+- [x] ignores adding invalid recipes to breakfast (180ms)
+- [x] ignores adding invalid recipes to lunch (182ms)
+- [x] ignores adding invalid recipes to dinner (208ms)
+- [x] ignores adding invalid recipes to multiple meals (458ms)
+- [x] removes a recipe from breakfast successfully (82ms)
+      √ removes a recipe from lunch successfully (110ms)
+      √ removes a recipe from dinner successfully (117ms)
+      √ removes a recipe from multiple meals successfully (137ms)
+      √ adds recipes to the breakfast meal only once - ignoring the second time adding the same recipe (94ms)
 ## Unit tests
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Implemented test case     | 0 |
-| To be implemented test cases      | 22     | 
-| Passing test cases | 0      | 
-| Failing test cases | 0      |
+| Implemented test case     | 5 |
+| To be implemented test cases      | 17     | 
 ### Recipe Controller
 - [ ] sends 404 response when recipeID is not provided for selecting recipe
 ### User Controller
-- [ ] sends 404 response when name is not provided for registeration  
-- [ ] sends 404 response when email is not provided for registeration
-- [ ] sends 404 response when password is not provided for registeration  
+- [x] sends 400 response when name is not provided for registeration  
+- [x] sends 400 response when email is not provided for registeration
+- [x] sends 400 response when password is not provided for registeration  
+- [x] registeration successful when name, email and password provided
 - [ ] sends 409 response when email that already exists is provided for registeration  
 - [ ] sends 404 response when email is not provided for deleting user  
 - [ ] sends 404 response when password is not provided for deleting user  
@@ -90,11 +125,10 @@
 - [ ] deleteUser gives error when email is invalid 
 - [ ] deleteUser gives error when client is invalid  
 - [ ] deleteUser gives error when connect is invalid  
-- [ ] storeUser stores user  
+- [x] storeUser stores user  
 - [ ] storeUser gives error when email is invalid 
 - [ ] storeUser gives error when name is invalid 
 - [ ] storeUser gives error when password is invalid 
-- [ ] storeUser gives error when client is invalid  
 - [ ] storeUser gives error when connect is invalid 
 # Frontend
 ## UI testing
