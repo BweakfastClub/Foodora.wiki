@@ -109,7 +109,7 @@
 ## Unit tests
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Implemented test case     | 5 |
+| Implemented test case     | 7 |
 | To be implemented test cases      | 46   | 
 ### Recipe Controller
 - [ ] sends 404 response when recipeID is not provided for selecting recipe
