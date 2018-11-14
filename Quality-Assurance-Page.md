@@ -9,6 +9,12 @@
 | Total Failing test cases | 0      |
 | Total bugs fixed | 4      |
 | Total bugs to be fixed | 0      |
+# Bugs status
+|	| Low Priority	| Medium Priority	| High Priority	| Resolved |  
+| ------------- |:-------------:| ------------- |:-------------:| ------------- |  
+| Milestone 3	| 0	| 1	| 1	| 2 |  
+| Alpha Release	| 1	| 0	| 2	| 3 |  
+| Beta Release(planned)	| 2	| 1	| 0	| 3 |   
 # Backend
 ## Integration tests
 | Tests         |    Number     | 
