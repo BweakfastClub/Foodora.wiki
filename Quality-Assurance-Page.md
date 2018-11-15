@@ -55,10 +55,10 @@
 - [x] sends 400 response when email is not provided  
 - [x] sends 200 response when deletes user successfully
 #### login
-- [x] sends 200 response for logging after creating new user  
+- [x] sends authentication token as response for logging after creating new user  
 - [x] sends 401 response with incorrect password  
 - [x] sends 401 response with unregestered user  
-- [ ] sends 200 response for existing user
+- [x] sends authentication token as response for existing user
 #### likes_recipe
 - [x] sends 200 response when recipe exist  
 - [x] sends error response when not logged in  
