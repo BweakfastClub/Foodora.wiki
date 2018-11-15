@@ -19,15 +19,15 @@
 ## Integration tests
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Implemented test case     | 51 |
-| To be implemented test cases      | 5     | 
+| Implemented test case     | 54 |
+| To be implemented test cases      | 2     | 
 ### Recipes
-- [ ] get all recipes
+- [x] get all recipes
 #### search 
 - [x] sends recipes for keyword  
 - [x] sends recipes for caloric value  
 - [x] sends recipes for keyword and caloric value  
-- [ ] sends result for empty value
+- [x] sends result for empty value
 #### id/:recipeID
 - [x] sends recipe when recipe is found   
 - [x] get recipe by Id should return null for non existing recipe (42ms)
