@@ -109,8 +109,8 @@
 ## Unit tests
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Implemented test case     | 7 |
-| To be implemented test cases      | 46   | 
+| Implemented test case     | 14 |
+| To be implemented test cases      | 6   | 
 ### Recipe Controller
 - [ ] sends 404 response when recipeID is not provided for selecting recipe
 ### User Controller
@@ -124,47 +124,16 @@
 - [ ] sends 404 response when email is not provided for logging in  
 - [ ] sends 404 response when password is not provided for logging in  
 ### User Model
-- [ ] selectAllUsers get all users   
-- [ ] selectAllUsers gives error when collection is invalid  
+- [x] selectAllUsers get all users 
 - [x] countLikedRecipes get counts of liked recipes
-- [x] countLikedRecipes gives error when collection is invalid  
-- [ ] deleteUser deletes user  
-- [ ] deleteUser gives error when email is invalid 
-- [ ] deleteUser gives error when collection is invalid  
-- [x] storeUser stores user  
-- [ ] storeUser gives error when email is not provided 
-- [ ] storeUser gives error when name is not provided 
-- [ ] storeUser gives error when password is not provided 
-- [ ] storeUser gives error when collection is not provided 
-- [ ] fetchUserInfo gets user info  
-- [ ] fetchUserInfo gives error when email is invalid 
-- [ ] fetchUserInfo gives error when collection is invalid  
-- [ ] dropUserTable user table gets dropped
-- [ ] dropUserTable gives error when collection is invalid  
-- [ ] likesRecipes adds recipe to user
-- [ ] likesRecipes gives error when email is not provided 
-- [ ] likesRecipes gives error when recipeID is not provided 
-- [ ] likesRecipes gives error when collection is not provided 
-- [ ] unlikesRecipes removes recipe from user
-- [ ] unlikesRecipes gives error when email is not provided 
-- [ ] unlikesRecipes gives error when recipeID is not provided 
-- [ ] unlikesRecipes gives error when collection is not provided 
-- [ ] addAllergies adds allergy to user
-- [ ] addAllergies gives error when email is not provided 
-- [ ] addAllergies gives error when recipeID is not provided 
-- [ ] addAllergies gives error when collection is not provided 
-- [ ] removeAllergies removes allergy from user
-- [ ] removeAllergies gives error when email is not provided 
-- [ ] removeAllergies gives error when recipeID is not provided 
-- [ ] removeAllergies gives error when collection is not provided 
-- [ ] addRecipesToMealPlan adds recipe to user's meal plan
-- [ ] addRecipesToMealPlan gives error when email is not provided 
-- [ ] addRecipesToMealPlan gives error when recipeID is not provided 
-- [ ] addRecipesToMealPlan gives error when collection is not provided 
-- [ ] removeRecipesFromMealPlan removes recipe from user's meal plan
-- [ ] removeRecipesFromMealPlan gives error when email is not provided 
-- [ ] removeRecipesFromMealPlan gives error when recipeID is not provided 
-- [ ] removeRecipesFromMealPlan gives error when collection is not provided  
+- [x] deleteUser deletes user
+- [x] storeUser stores user
+- [x] fetchUserInfo gets user info
+- [x] dropUserTable user table gets dropped
+- [x] likesRecipes adds recipe to user
+- [x] unlikesRecipes removes recipe from user
+- [x] addRecipesToMealPlan adds recipe to user's meal plan
+- [x] removeRecipesFromMealPlan removes recipe from user's meal plan
 # Frontend
 ## UI testing
 | Tests         |    Number     | 
