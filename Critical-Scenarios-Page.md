@@ -16,7 +16,7 @@ Recipes Model-> Recipes Controller: Return Query Result
 Recipes Controller-> Mobile Applicatoin: Returns HTTP Response
 -->
 
-**Meal Planning**
+**Recommend Recipe**
 
 ![Interaction Diagram for Meal Planning](https://imgur.com/TfwHZuy.png)
 
