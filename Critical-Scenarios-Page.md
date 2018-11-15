@@ -40,5 +40,5 @@ Users Controller->Application: Return Recommendations
 ## Key Mechanisms
 
 Example of error handling:
-![](https://imgur.com/YFKUgqH.png)
+![](https://i.imgur.com/t1lTurE.jpg)
 
