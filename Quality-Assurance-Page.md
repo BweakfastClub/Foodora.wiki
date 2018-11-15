@@ -138,10 +138,8 @@
 ## UI testing
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Implemented test case     | 0 |
-| To be implemented test cases      | 37    | 
-| Passing test cases | 0    | 
-| Failing test cases | 0    |
+| Implemented test case     | 6 |
+| To be implemented test cases      | 31    | 
 ### Setup screen 1
 - [ ] shows error when age is a number  
 - [ ] shows error when age is letters or fraction   
@@ -153,12 +151,12 @@
 - [ ] opens home screen when tap forward button  
 - [ ] opens setup screen 1 when tap backward button
 ### Login Screen
-- [ ] shows error when email is blank  
-- [ ] shows error when password is blank  
-- [ ] shows error when email in invalid  
-- [ ] shows error when password is invalid  
-- [ ] opens home screen when taps login button  
-- [ ] opens register screen when taps register button
+- [x] shows error when email is blank  
+- [x] shows error when password is blank  
+- [x] shows error when email in invalid  
+- [x] shows error when password is invalid  
+- [x] opens home screen when taps login button  
+- [x] opens register screen when taps register button
 ### Register Screen
 - [ ] shows error when name is blank  
 - [ ] shows error when email is blank  
