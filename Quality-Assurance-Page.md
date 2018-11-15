@@ -1,14 +1,14 @@
-# Test Stasus
+# Test Status
 ![](https://scontent-yyz1-1.xx.fbcdn.net/v/t1.15752-9/44399606_263171471280974_5583720852194590720_n.png?_nc_cat=101&_nc_ht=scontent-yyz1-1.xx&oh=dbd441caf3d50b13ef68beed06691432&oe=5C4D123E)
 
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Total Implemented test case     | 28 |
-| Total To be implemented test cases      | 65     | 
-| Total Passing test cases | 28      | 
-| Total Failing test cases | 0      |
+| Total Implemented test case     | 84 |
+| Total To be implemented test cases      | 28     | 
+| Total Passing test cases | 83      | 
+| Total Failing test cases | 1      |
 | Total bugs fixed | 4      |
-| Total bugs to be fixed | 0      |
+| Total bugs to be fixed | 2      |
 # Bugs status
 |	| Low Priority	| Medium Priority	| High Priority	| Resolved |  
 | ------------- |:-------------:| ------------- |:-------------:| ------------- |  
@@ -138,45 +138,45 @@
 ## UI testing
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Implemented test case     | 6 |
-| To be implemented test cases      | 31    | 
-### Setup screen 1
-- [ ] shows error when age is a number  
-- [ ] shows error when age is letters or fraction   
-- [ ] shows error when both vegan and vegeterian  
-- [ ] opens setup screen 2 when tap forward button
+| Implemented test cases     | 16 |
+| To be implemented test cases      | 20    | 
+### Setup screen 1   
+- [x] shows error when both vegan and vegetarian are checked  
+- [x] opens setup screen 2 when tap forward button
 ### Setup screen 2
-- [ ] checkmark is disabled when 3 recipes are not selected  
-- [ ] enable checkmark when 3 recipes are selected  
-- [ ] opens home screen when tap forward button  
-- [ ] opens setup screen 1 when tap backward button
+- [x] shows error when less than 3 recipes are selected  
+- [x] opens home screen when the user is successfully setup  
+- [x] opens setup screen 1 when the user clicks the back button
 ### Login Screen
 - [x] shows error when email is blank  
 - [x] shows error when password is blank  
 - [x] shows error when email in invalid  
 - [x] shows error when password is invalid  
-- [x] opens home screen when taps login button  
-- [x] opens register screen when taps register button
+- [ ] opens home screen when login is successful
+- [x] shows toast saying "Invalid username/password combination" when user enters incorrect login info  
+- [ ] opens register screen when "Don't have an account? Sign up!" is clicked
 ### Register Screen
 - [ ] shows error when name is blank  
 - [ ] shows error when email is blank  
 - [ ] shows error when password is blank  
 - [ ] shows error when email in invalid  
 - [ ] shows error when password is invalid  
-- [ ] opens login screen when taps login button  
-- [ ] opens home screen when taps sign up button
+- [ ] opens login screen when "Already have an account? Login!" is clicked
+- [ ] opens setup screen when user successfully registers
 ### Search Screen
 - [ ] Shows “You haven’t searched for anything” screen when the search field is empty  
 - [ ] Shows “There are no results available” screen when the search field has a query but no results exist
 - [ ] Shows results when results to a query do exist
 - [ ] opens recipe screen when taps a recipe on search screen 
 ### Navigation bar
-- [ ] opens home screen when taps home button  
-- [ ] opens search screen when taps search button
-- [ ] opens meal plan screen when taps meal plan button
+- [x] opens home screen when taps home button  
+- [x] opens search screen when taps search button
+- [x] opens meal plan screen when taps meal plan button
 ### Home screen
 - [ ] opens recipe screen when taps a recipe on home screen  
-- [ ] opens user profile screen when taps user button
+- [x] opens user profile screen when user taps top-left button and they are logged in
+- [x] opens login screen when user taps top-left button and they aren't logged in
+- [x] opens settings screen when user taps top-right button and they are logged in
 ### Recipe screen
 - [ ] "Add to meal plan" button appears when recipe is not added in mealplan  
 - [ ] "Remove from meal plan" button appears when recipe is added in mealplan  
@@ -185,5 +185,4 @@
 ### Meal plan screen
 - [ ] opens recipe screen when taps a recipe on meal plan screen 
 ### User profile screen
-- [ ] shows correct user information 
-- [ ] tap edit button takes to setup screen 1
+- [ ] shows correct user information
