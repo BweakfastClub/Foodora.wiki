@@ -23,7 +23,7 @@
 
 
 *Testable Definitions*
-The requirements will be tested using integration, UI, unit and performance testing. We will be using "Mocha":https://www.npmjs.com/package/mocha and "Chai":https://www.npmjs.com/package/chai for unit and integration testing as well as "loadtest":https://www.npmjs.com/package/loadtest for performance testing and "Nightwatch":http://nightwatchjs.org/ for UI testing.
+The requirements will be tested using integration, UI, unit and performance testing. We will be using "Mocha":https://www.npmjs.com/package/mocha and "Chai":https://www.npmjs.com/package/chai for unit and integration testing as well as "artillery.io":https://artillery.io/ for load testing and "Jest":https://jestjs.io/ for UI testing.
 
 
 ***
