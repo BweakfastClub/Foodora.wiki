@@ -2,11 +2,9 @@
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
 | Total Implemented test case     | 84 |
-| Total To be implemented test cases      | 28     | 
+| Total number of planned tests      | 112     |
 | Total Passing test cases | 83      | 
 | Total Failing test cases | 1      |
-| Total bugs fixed | 4      |
-| Total bugs to be fixed | 2      |
 # Bugs status
 |	| Low Priority	| Medium Priority	| High Priority	| Resolved |  
 | ------------- |:-------------:| ------------- |:-------------:| ------------- |  
@@ -144,8 +142,6 @@
 ## Status
 [[images/ui_test.png]]
 ## UI testing
-| Tests         |    Number     | 
-| ------------- |:-------------:| 
 | Tests         |    Number     |
 | ------------- |:-------------:|
 | Implemented test case by alpha release    | 0 |
