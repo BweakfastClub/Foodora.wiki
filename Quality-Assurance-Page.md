@@ -1,6 +1,4 @@
 # Test Status
-![](https://scontent-yyz1-1.xx.fbcdn.net/v/t1.15752-9/44399606_263171471280974_5583720852194590720_n.png?_nc_cat=101&_nc_ht=scontent-yyz1-1.xx&oh=dbd441caf3d50b13ef68beed06691432&oe=5C4D123E)
-
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
 | Total Implemented test case     | 84 |
@@ -17,10 +15,13 @@
 | Beta Release(planned)	| 2	| 1	| 0	| 3 |   
 # Backend
 ## Integration tests
-| Tests         |    Number     | 
-| ------------- |:-------------:| 
-| Implemented test case     | 54 |
-| To be implemented test cases      | 2     | 
+| Tests         |    Number     |
+| ------------- |:-------------:|
+| Implemented test case by alpha release    | 28 |
+| Implemented test case by beta release    | 54 |
+| Total number of planned tests      | 56     |
+## Status
+[[images/integration_test.png]]
 ### Recipes
 - [x] get all recipes
 #### search 
@@ -107,10 +108,13 @@
 - [x] removes a recipe from multiple meals successfully (137ms)
 - [x] adds recipes to the breakfast meal only once - ignoring the second time adding the same recipe (94ms)
 ## Unit tests
-| Tests         |    Number     | 
-| ------------- |:-------------:| 
-| Implemented test case     | 14 |
-| To be implemented test cases      | 6   | 
+| Tests         |    Number     |
+| ------------- |:-------------:|
+| Implemented test case by alpha release    | 0 |
+| Implemented test case by beta release    | 14 |
+| Total number of planned tests      | 20     |
+## Status
+[[images/unit_test.png]]
 ### Recipe Controller
 - [ ] sends 404 response when recipeID is not provided for selecting recipe
 ### User Controller
@@ -134,12 +138,21 @@
 - [x] unlikesRecipes removes recipe from user
 - [x] addRecipesToMealPlan adds recipe to user's meal plan
 - [x] removeRecipesFromMealPlan removes recipe from user's meal plan
+## Load tests
+[[images/load_test.png]]
 # Frontend
+## Status
+[[images/ui_test.png]]
 ## UI testing
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Implemented test cases     | 16 |
-| To be implemented test cases      | 20    | 
+| Tests         |    Number     |
+| ------------- |:-------------:|
+| Implemented test case by alpha release    | 0 |
+| Implemented test case by beta release    | 16 |
+| Total number of planned tests      | 36     |
+| Passing test cases     | 15 |
+| Failing test cases      | 1    |
 ### Setup screen 1   
 - [x] shows error when both vegan and vegetarian are checked  
 - [x] opens setup screen 2 when tap forward button
