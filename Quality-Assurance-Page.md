@@ -12,6 +12,7 @@
 | Alpha Release	| 1	| 0	| 2	| 3 |  
 | Beta Release(planned)	| 2	| 1	| 0	| 3 |   
 # Backend
+Tests are run for every PR before merging in master
 ## Integration tests
 | Tests         |    Number     |
 | ------------- |:-------------:|
@@ -139,6 +140,7 @@
 ## Load tests
 [[images/load_test.png]]
 # Frontend
+Tests are run before merging in master
 ## Status
 [[images/ui_test.png]]
 ## UI testing
