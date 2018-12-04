@@ -1,9 +1,9 @@
 # Test Status
 | Tests         |    Number     | 
 | ------------- |:-------------:| 
-| Total Implemented test case     | 84 |
-| Total number of planned tests      | 112     |
-| Total Passing test cases | 83      | 
+| Total Implemented test case     | 102 |
+| Total number of planned tests      | 125     |
+| Total Passing test cases | 101      | 
 | Total Failing test cases | 1      |
 # Bugs status
 |	| Low Priority	| Medium Priority	| High Priority	| Resolved |  
