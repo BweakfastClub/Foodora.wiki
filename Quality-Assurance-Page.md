@@ -110,22 +110,35 @@ Tests are run for every PR before merging in master
 | Tests         |    Number     |
 | ------------- |:-------------:|
 | Implemented test case by alpha release    | 0 |
-| Implemented test case by beta release    | 14 |
-| Total number of planned tests      | 20     |
+| Implemented test case by beta release    | 32 |
+| Total number of planned tests      | 33     |
 ## Status
 [[images/unit_test.png]]
 ### Recipe Controller
 - [ ] sends 404 response when recipeID is not provided for selecting recipe
 ### User Controller
-- [x] sends 400 response when name is not provided for registeration  
-- [x] sends 400 response when email is not provided for registeration
-- [x] sends 400 response when password is not provided for registeration  
-- [x] registeration successful when name, email and password provided
-- [ ] sends 409 response when email that already exists is provided for registeration  
-- [ ] sends 404 response when email is not provided for deleting user  
-- [ ] sends 404 response when password is not provided for deleting user  
-- [ ] sends 404 response when email is not provided for logging in  
-- [ ] sends 404 response when password is not provided for logging in  
+- [x]calls verify token
+- [x]recieves error for invalid token 
+- [x]calls store users 
+- [x]does not calls store users due to missing password 
+- [x]does not calls store users due to missing email
+- [x]does not calls store users due to missing name 
+- [x]gives error when storing same user 
+- [x]gives error when store users fails 
+- [x]calls delete users 
+- [x]does not calls delete users due to missing password 
+- [x]does not calls delete users due to missing email 
+- [x]gives error when delete users fails 
+- [x]calls login 
+- [x]does not calls login users due to missing password 
+- [x]does not calls login users due to missing email
+- [x]gives error when login users fails 
+- [x]calls change users info 
+- [x]does not calls change users info due to missing password
+- [x]does not calls change users info due to missing name and missing new password 
+- [x]gives error when verify token fails
+- [x]gives error when authorize users fails 
+- [x]gives error when change users info fails 
 ### User Model
 - [x] selectAllUsers get all users 
 - [x] countLikedRecipes get counts of liked recipes
