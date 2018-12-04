@@ -162,8 +162,6 @@ Tests are run before merging in master
 | Implemented test case by alpha release    | 0 |
 | Implemented test case by beta release    | 16 |
 | Total number of planned tests      | 36     |
-| Passing test cases     | 15 |
-| Failing test cases      | 1    |
 ### Setup screen 1   
 - [x] shows error when both vegan and vegetarian are checked  
 - [x] opens setup screen 2 when tap forward button
